@@ -117,8 +117,8 @@
     {
       "company": "Poka Inc.",
       "title": "Lead Developer, iOS & VisionOS",
-      "dates": "2021 — Present",
-      "description": "Senior developer on a connected worker platform serving 200,000+ DAU. Driving full-stack evolution across mobile clients and backend integrations while ensuring 99.999% stability.",
+      "dates": "2021 — 2026",
+      "description": "Senior developer on a connected worker platform serving 200,000+ DAU. Drove full-stack evolution across mobile clients and backend integrations while ensuring 99.999% stability.",
       "bullets": [
         "Operational Excellence: Major refactoring of 450K-line codebase — raised stability to 99.999% crash-free and doubled test coverage (30% to 60%)",
         "CI/CD Performance: Migrated pipeline to MacStadium, accelerating builds by 50% and enabling 4 daily releases (up from 1/week)",

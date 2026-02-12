@@ -1,9 +1,9 @@
 ---
 company: "Poka Inc."
 title: "Lead Developer, iOS & VisionOS"
-dates: "2021 - Present"
+dates: "2021 - 2026"
 order: 1
-description: "Senior developer on a connected worker platform serving 200,000+ DAU. Driving technical evolution, cross-functional alignment, and hands-on contributions across a 450K-line codebase."
+description: "Senior developer on a connected worker platform serving 200,000+ DAU. Drove technical evolution, cross-functional alignment, and hands-on contributions across a 450K-line codebase."
 ---
 
 Poka is a connected worker platform with over 200,000 daily active users that helps manufacturers improve productivity and knowledge sharing on the factory floor. The iOS application is supported by a mature, production-grade codebase of 450,000 lines of Swift and 55,000 lines of legacy Objective-C, while consistently maintaining a crash-free session rate above 99.999%.

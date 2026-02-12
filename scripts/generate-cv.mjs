@@ -44,8 +44,8 @@ const variants = [
       {
         company: "Poka Inc.",
         title: "Lead Developer, iOS & VisionOS",
-        dates: "2021 — Present",
-        description: "Senior developer on a connected worker platform serving 200,000+ DAU. Driving full-stack evolution across mobile clients and backend integrations while ensuring 99.999% stability.",
+        dates: "2021 — 2026",
+        description: "Senior developer on a connected worker platform serving 200,000+ DAU. Drove full-stack evolution across mobile clients and backend integrations while ensuring 99.999% stability.",
         bullets: [
           "Operational Excellence: Major refactoring of 450K-line codebase — raised stability to 99.999% crash-free and doubled test coverage (30% to 60%)",
           "CI/CD Performance: Migrated pipeline to MacStadium, accelerating builds by 50% and enabling 4 daily releases (up from 1/week)",
@@ -150,8 +150,8 @@ const variants = [
       {
         company: "Poka Inc.",
         title: "Lead Developer, iOS & VisionOS",
-        dates: "2021 — Present",
-        description: "Senior developer on a leading connected worker platform serving 200,000+ daily active users. Driving evolution toward modern architectures (SwiftUI, Combine) while maintaining legacy systems (Obj-C), ensuring critical stability at 99.999%.",
+        dates: "2021 — 2026",
+        description: "Senior developer on a leading connected worker platform serving 200,000+ daily active users. Drove evolution toward modern architectures (SwiftUI, Combine) while maintaining legacy systems (Obj-C), ensuring critical stability at 99.999%.",
         bullets: [
           "visionOS Innovation: Led end-to-end development of the 1st industrial solution on the visionOS App Store (secured Vision Pro Dev Kit after Apple review)",
           "Operational Excellence: Major refactoring effort that raised stability to 99.999% crash-free and doubled test coverage (30% to 60%)",
@@ -256,8 +256,8 @@ const variants = [
       {
         company: "Poka Inc.",
         title: "Architect, Lead iOS & VisionOS",
-        dates: "2021 — Present",
-        description: "Technical architect for a connected worker platform serving 200,000+ DAU. Leading architectural evolution, team transformation, and cross-functional alignment across a 450K-line codebase.",
+        dates: "2021 — 2026",
+        description: "Technical architect for a connected worker platform serving 200,000+ DAU. Led architectural evolution, team transformation, and cross-functional alignment across a 450K-line codebase.",
         bullets: [
           "Architecture Leadership: Introduced internal tools, reusable libraries, and standardized practices — achieved 99.999% crash-free rate",
           "Technical Mentorship: Provided technical mentorship, training curriculum, and cross-timezone code reviews for 20 developers onboarded internationally — operational within 3 months",
@@ -363,7 +363,7 @@ const variants = [
       {
         company: "Poka Inc.",
         title: "Lead Developer",
-        dates: "2021 — Present",
+        dates: "2021 — 2026",
         description: "Senior developer on a connected worker platform serving 200,000+ DAU. Designed REST API contracts and data synchronization strategies bridging frontend and backend teams.",
         bullets: [
           "API Architecture: Designed REST API contracts enabling seamless interoperability between mobile clients and backend microservices — adopted as the standard across frontend and backend teams",
@@ -483,7 +483,7 @@ const variants = [
       {
         company: "Poka Inc.",
         title: "Lead développeur",
-        dates: "2021 — Présent",
+        dates: "2021 — 2026",
         description: "Développeur sénior d'une plateforme pour travailleurs connectés servant plus de 200 000 utilisateurs actifs quotidiens. Conception des contrats d'API REST et stratégies de synchronisation reliant les équipes frontend et backend.",
         bullets: [
           "Architecture API : Conception des contrats d'API REST assurant l'interopérabilité entre clients mobiles et microservices backend — adoptés comme standard par les équipes frontend et backend",
@@ -601,7 +601,7 @@ const variants = [
       {
         company: "Poka Inc.",
         title: "Lead développeur, iOS & VisionOS",
-        dates: "2021 — Présent",
+        dates: "2021 — 2026",
         description: "Développeur sénior d'une plateforme pour travailleurs connectés servant plus de 200 000 utilisateurs actifs quotidiens. Pilotage de l'évolution full-stack des clients mobiles et intégrations backend, garantissant une stabilité de 99,999 %.",
         bullets: [
           "Excellence opérationnelle : Refactorisation majeure d'une base de code de 450K lignes — stabilité portée à 99,999 % et couverture de tests doublée (30 % à 60 %)",
@@ -720,7 +720,7 @@ const variants = [
       {
         company: "Poka Inc.",
         title: "Lead développeur, iOS & VisionOS",
-        dates: "2021 — Présent",
+        dates: "2021 — 2026",
         description: "Développeur sénior d'une plateforme de référence pour travailleurs connectés servant quotidiennement plus de 200 000 utilisateurs actifs. Pilotage de l'évolution vers des architectures modernes (SwiftUI, Combine) et maintenance du legacy (Obj-C), tout en garantissant une stabilité critique de 99,999 %.",
         bullets: [
           "Innovation visionOS : Encadrement complet du développement de la 1re solution industrielle sur l'App Store visionOS (obtention du Vision Pro Dev Kit après revue par Apple)",
@@ -839,7 +839,7 @@ const variants = [
       {
         company: "Poka Inc.",
         title: "Architecte, Lead iOS & VisionOS",
-        dates: "2021 — Présent",
+        dates: "2021 — 2026",
         description: "Architecte technique d'une plateforme pour travailleurs connectés servant plus de 200 000 utilisateurs actifs quotidiens. Direction de l'évolution architecturale, transformation d'équipe et alignement interfonctionnel sur une base de code de 450K lignes.",
         bullets: [
           "Leadership architectural : Introduction d'outils internes, bibliothèques réutilisables et pratiques standardisées — stabilité portée à 99,999 %",
