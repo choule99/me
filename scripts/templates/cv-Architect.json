@@ -63,10 +63,19 @@
       ]
     },
     {
+      "label": "Platforms",
+      "items": [
+        "iOS",
+        "iPadOS",
+        "watchOS",
+        "visionOS",
+        "Android"
+      ]
+    },
+    {
       "label": "Mobile/Web",
       "items": [
         "iOS SDK",
-        "visionOS SDK",
         "SwiftUI",
         "Android SDK",
         "Angular"
@@ -116,6 +125,17 @@
     }
   ],
   "experience": [
+    {
+      "company": "Desjardins",
+      "title": "Senior iOS Developer",
+      "dates": "2026 — Present",
+      "description": "Senior iOS developer at North America's largest cooperative financial group. Contributing to mobile architecture and technical conception using Swift and Kotlin Multiplatform.",
+      "bullets": [
+        "Architecture & Conception: Contributing to iOS architecture design, technical analysis, and application conception for financial services",
+        "Cross-Platform Strategy: Leveraging Kotlin Multiplatform (KMP) for shared business logic across mobile platforms",
+        "Technical Documentation: Establishing documentation practices and driving testing strategy"
+      ]
+    },
     {
       "company": "Poka Inc.",
       "title": "Architect, Lead iOS & VisionOS",

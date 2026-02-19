@@ -30,7 +30,8 @@ const variants = [
       { label: "Languages", items: ["Java", "Swift", "Kotlin", "TypeScript", "SQL", "Python"] },
       { label: "Backend", items: ["Spring Boot", "Hibernate", "Node.js", "PostgreSQL", "MySQL"] },
       { label: "Frontend", items: ["Angular", "React", "SwiftUI", "UIKit"] },
-      { label: "Mobile", items: ["iOS SDK", "visionOS SDK", "Android SDK", "Combine"] },
+      { label: "Platforms", items: ["iOS", "iPadOS", "watchOS", "visionOS", "Android"] },
+      { label: "Mobile", items: ["iOS SDK", "Android SDK", "Kotlin Multiplatform", "Combine"] },
       { label: "Architecture", items: ["REST API Design", "MVVM", "SOLID", "Microservices", "Clean Architecture"] },
       { section: "DevOps & Tools" },
       { label: "CI/CD", items: ["GitHub Actions", "Fastlane", "Jenkins", "Docker", "Kubernetes"] },
@@ -41,6 +42,17 @@ const variants = [
       { label: "Spoken", items: ["French and English (fully bilingual)"] },
     ],
     experience: [
+      {
+        company: "Desjardins",
+        title: "Senior iOS Developer",
+        dates: "2026 — Present",
+        description: "Senior iOS developer at North America's largest cooperative financial group. Building and evolving mobile solutions using Swift and Kotlin Multiplatform.",
+        bullets: [
+          "iOS Development: Building features with Swift and Kotlin Multiplatform (KMP) for cross-platform shared logic",
+          "Architecture & Conception: Contributing to iOS architecture design, technical analysis, and application conception",
+          "Quality & Documentation: Driving testing strategy and maintaining technical documentation",
+        ],
+      },
       {
         company: "Poka Inc.",
         title: "Lead Developer, iOS & VisionOS",
@@ -133,8 +145,9 @@ const variants = [
     ],
     skills: [
       { section: "iOS & Apple Expertise" },
-      { label: "Languages", items: ["Swift (expert)", "SwiftUI", "Combine", "Objective-C (legacy)"] },
-      { label: "Frameworks", items: ["visionOS", "ARKit", "Core Data", "Core Location", "MapKit", "AVFoundation"] },
+      { label: "Languages", items: ["Swift (expert)", "SwiftUI", "Objective-C (legacy)"] },
+      { label: "Platforms", items: ["iOS", "iPadOS", "watchOS", "visionOS", "Android"] },
+      { label: "Frameworks", items: ["Combine", "Kotlin Multiplatform", "ARKit", "Core Data", "Core Location", "MapKit", "AVFoundation"] },
       { label: "Architecture", items: ["Modular Architecture", "MVVM", "Clean Architecture", "Design Patterns", "SOLID"] },
       { label: "Concurrency", items: ["Swift Concurrency (Async/Await)", "GCD"] },
       { section: "Tooling & DevOps" },
@@ -147,6 +160,17 @@ const variants = [
       { label: "Spoken", items: ["French and English (fully bilingual)"] },
     ],
     experience: [
+      {
+        company: "Desjardins",
+        title: "Senior iOS Developer",
+        dates: "2026 — Present",
+        description: "Senior iOS developer at North America's largest cooperative financial group. Developing and architecting mobile solutions using Swift and Kotlin Multiplatform for millions of members.",
+        bullets: [
+          "iOS Development: Building native iOS features with Swift and shared business logic via Kotlin Multiplatform (KMP)",
+          "iOS Architecture: Contributing to architecture design, ensuring scalability and maintainability of the mobile platform",
+          "Quality Engineering: Driving testing strategy, technical analysis, and comprehensive documentation practices",
+        ],
+      },
       {
         company: "Poka Inc.",
         title: "Lead Developer, iOS & VisionOS",
@@ -244,7 +268,8 @@ const variants = [
       { section: "Technical Stack" },
       { label: "Languages", items: ["Java", "Swift", "Kotlin", "TypeScript", "SQL", "Python"] },
       { label: "Backend", items: ["Spring Boot", "Hibernate", "Node.js", "PostgreSQL", "MySQL", "Docker"] },
-      { label: "Mobile/Web", items: ["iOS SDK", "visionOS SDK", "SwiftUI", "Android SDK", "Angular"] },
+      { label: "Platforms", items: ["iOS", "iPadOS", "watchOS", "visionOS", "Android"] },
+      { label: "Mobile/Web", items: ["iOS SDK", "SwiftUI", "Android SDK", "Angular"] },
       { section: "Leadership & DevOps" },
       { label: "Leadership", items: ["Team Mentorship", "Code Reviews", "Technical Discovery", "Onboarding"] },
       { label: "CI/CD", items: ["GitHub Actions", "Fastlane", "Jenkins", "Docker", "Kubernetes"] },
@@ -253,6 +278,17 @@ const variants = [
       { label: "Spoken", items: ["French and English (fully bilingual)"] },
     ],
     experience: [
+      {
+        company: "Desjardins",
+        title: "Senior iOS Developer",
+        dates: "2026 — Present",
+        description: "Senior iOS developer at North America's largest cooperative financial group. Contributing to mobile architecture and technical conception using Swift and Kotlin Multiplatform.",
+        bullets: [
+          "Architecture & Conception: Contributing to iOS architecture design, technical analysis, and application conception for financial services",
+          "Cross-Platform Strategy: Leveraging Kotlin Multiplatform (KMP) for shared business logic across mobile platforms",
+          "Technical Documentation: Establishing documentation practices and driving testing strategy",
+        ],
+      },
       {
         company: "Poka Inc.",
         title: "Architect, Lead iOS & VisionOS",
@@ -360,6 +396,17 @@ const variants = [
       { label: "Spoken", items: ["French and English (fully bilingual)"] },
     ],
     experience: [
+      {
+        company: "Desjardins",
+        title: "Senior iOS Developer",
+        dates: "2026 — Present",
+        description: "Senior iOS developer at North America's largest cooperative financial group. Developing mobile solutions using Kotlin Multiplatform for shared business logic across platforms.",
+        bullets: [
+          "Kotlin Multiplatform: Building shared business logic with Kotlin Multiplatform (KMP), bridging iOS and Android platforms",
+          "Technical Analysis: Contributing to application conception, technical analysis, and architecture design",
+          "Quality & Documentation: Driving testing strategy and maintaining technical documentation",
+        ],
+      },
       {
         company: "Poka Inc.",
         title: "Lead Developer",
@@ -481,6 +528,17 @@ const variants = [
     ],
     experience: [
       {
+        company: "Desjardins",
+        title: "Développeur iOS sénior",
+        dates: "2026 — Présent",
+        description: "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Développement de solutions mobiles avec Kotlin Multiplatform pour la logique d'affaires partagée entre plateformes.",
+        bullets: [
+          "Kotlin Multiplatform : Construction de la logique d'affaires partagée avec Kotlin Multiplatform (KMP), reliant les plateformes iOS et Android",
+          "Analyse technique : Contribution à la conception applicative, l'analyse technique et la conception architecturale",
+          "Qualité & Documentation : Pilotage de la stratégie de tests et maintenance de la documentation technique",
+        ],
+      },
+      {
         company: "Poka Inc.",
         title: "Lead développeur",
         dates: "2021 — 2026",
@@ -587,7 +645,8 @@ const variants = [
       { label: "Langages", items: ["Java", "Swift", "Kotlin", "TypeScript", "SQL", "Python"] },
       { label: "Backend", items: ["Spring Boot", "Hibernate", "Node.js", "PostgreSQL", "MySQL"] },
       { label: "Frontend", items: ["Angular", "React", "SwiftUI", "UIKit"] },
-      { label: "Mobile", items: ["iOS SDK", "visionOS SDK", "Android SDK", "Combine"] },
+      { label: "Plateformes", items: ["iOS", "iPadOS", "watchOS", "visionOS", "Android"] },
+      { label: "Mobile", items: ["iOS SDK", "Android SDK", "Kotlin Multiplatform", "Combine"] },
       { label: "Architecture", items: ["REST API Design", "MVVM", "SOLID", "Microservices", "Clean Architecture"] },
       { section: "DevOps & Outils" },
       { label: "CI/CD", items: ["GitHub Actions", "Fastlane", "Jenkins", "Docker", "Kubernetes"] },
@@ -598,6 +657,17 @@ const variants = [
       { label: "Langues", items: ["Français et Anglais (parfaitement bilingue)"] },
     ],
     experience: [
+      {
+        company: "Desjardins",
+        title: "Développeur iOS sénior",
+        dates: "2026 — Présent",
+        description: "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Construction et évolution de solutions mobiles avec Swift et Kotlin Multiplatform.",
+        bullets: [
+          "Développement iOS : Construction de fonctionnalités avec Swift et Kotlin Multiplatform (KMP) pour la logique partagée multiplateforme",
+          "Architecture & Conception : Contribution à la conception architecturale iOS, l'analyse technique et la conception applicative",
+          "Qualité & Documentation : Pilotage de la stratégie de tests et maintenance de la documentation technique",
+        ],
+      },
       {
         company: "Poka Inc.",
         title: "Lead développeur, iOS & VisionOS",
@@ -703,8 +773,9 @@ const variants = [
     ],
     skills: [
       { section: "Expertise iOS & Apple" },
-      { label: "Langages", items: ["Swift (expert)", "SwiftUI", "Combine", "Objective-C (legacy)"] },
-      { label: "Frameworks", items: ["visionOS", "ARKit", "Core Data", "Core Location", "MapKit", "AVFoundation"] },
+      { label: "Langages", items: ["Swift (expert)", "SwiftUI", "Objective-C (legacy)"] },
+      { label: "Plateformes", items: ["iOS", "iPadOS", "watchOS", "visionOS", "Android"] },
+      { label: "Frameworks", items: ["Combine", "Kotlin Multiplatform", "ARKit", "Core Data", "Core Location", "MapKit", "AVFoundation"] },
       { label: "Architecture", items: ["Modular Architecture", "MVVM", "Clean Architecture", "Design Patterns", "SOLID"] },
       { label: "Concurrence", items: ["Swift Concurrency (Async/Await)", "GCD"] },
       { section: "Outillage & DevOps" },
@@ -717,6 +788,17 @@ const variants = [
       { label: "Langues", items: ["Français et Anglais (parfaitement bilingue)"] },
     ],
     experience: [
+      {
+        company: "Desjardins",
+        title: "Développeur iOS sénior",
+        dates: "2026 — Présent",
+        description: "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Développement et architecture de solutions mobiles avec Swift et Kotlin Multiplatform pour des millions de membres.",
+        bullets: [
+          "Développement iOS : Construction de fonctionnalités natives iOS avec Swift et logique d'affaires partagée via Kotlin Multiplatform (KMP)",
+          "Architecture iOS : Contribution à la conception architecturale, assurant la scalabilité et la maintenabilité de la plateforme mobile",
+          "Qualité logicielle : Pilotage de la stratégie de tests, analyse technique et pratiques de documentation complètes",
+        ],
+      },
       {
         company: "Poka Inc.",
         title: "Lead développeur, iOS & VisionOS",
@@ -827,7 +909,8 @@ const variants = [
       { section: "Stack Technique" },
       { label: "Langages", items: ["Java", "Swift", "Kotlin", "TypeScript", "SQL", "Python"] },
       { label: "Backend", items: ["Spring Boot", "Hibernate", "Node.js", "PostgreSQL", "MySQL", "Docker"] },
-      { label: "Mobile/Web", items: ["iOS SDK", "visionOS SDK", "SwiftUI", "Android SDK", "Angular"] },
+      { label: "Plateformes", items: ["iOS", "iPadOS", "watchOS", "visionOS", "Android"] },
+      { label: "Mobile/Web", items: ["iOS SDK", "SwiftUI", "Android SDK", "Angular"] },
       { section: "Leadership & DevOps" },
       { label: "Leadership", items: ["Mentorat d'équipe", "Code Reviews", "Découverte technique", "Onboarding"] },
       { label: "CI/CD", items: ["GitHub Actions", "Fastlane", "Jenkins", "Docker", "Kubernetes"] },
@@ -836,6 +919,17 @@ const variants = [
       { label: "Langues", items: ["Français et Anglais (parfaitement bilingue)"] },
     ],
     experience: [
+      {
+        company: "Desjardins",
+        title: "Développeur iOS sénior",
+        dates: "2026 — Présent",
+        description: "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Contribution à l'architecture mobile et à la conception technique avec Swift et Kotlin Multiplatform.",
+        bullets: [
+          "Architecture & Conception : Contribution à la conception architecturale iOS, l'analyse technique et la conception applicative pour les services financiers",
+          "Stratégie multiplateforme : Utilisation de Kotlin Multiplatform (KMP) pour la logique d'affaires partagée entre plateformes mobiles",
+          "Documentation technique : Établissement de pratiques de documentation et pilotage de la stratégie de tests",
+        ],
+      },
       {
         company: "Poka Inc.",
         title: "Architecte, Lead iOS & VisionOS",

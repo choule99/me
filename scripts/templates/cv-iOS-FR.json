@@ -36,14 +36,24 @@
       "items": [
         "Swift (expert)",
         "SwiftUI",
-        "Combine",
         "Objective-C (legacy)"
+      ]
+    },
+    {
+      "label": "Plateformes",
+      "items": [
+        "iOS",
+        "iPadOS",
+        "watchOS",
+        "visionOS",
+        "Android"
       ]
     },
     {
       "label": "Frameworks",
       "items": [
-        "visionOS",
+        "Combine",
+        "Kotlin Multiplatform",
         "ARKit",
         "Core Data",
         "Core Location",
@@ -124,6 +134,17 @@
     }
   ],
   "experience": [
+    {
+      "company": "Desjardins",
+      "title": "Développeur iOS sénior",
+      "dates": "2026 — Présent",
+      "description": "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Développement et architecture de solutions mobiles avec Swift et Kotlin Multiplatform pour des millions de membres.",
+      "bullets": [
+        "Développement iOS : Construction de fonctionnalités natives iOS avec Swift et logique d'affaires partagée via Kotlin Multiplatform (KMP)",
+        "Architecture iOS : Contribution à la conception architecturale, assurant la scalabilité et la maintenabilité de la plateforme mobile",
+        "Qualité logicielle : Pilotage de la stratégie de tests, analyse technique et pratiques de documentation complètes"
+      ]
+    },
     {
       "company": "Poka Inc.",
       "title": "Lead développeur, iOS & VisionOS",

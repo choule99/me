@@ -197,6 +197,20 @@ declare module 'astro:content' {
   collection: "experience";
   data: InferEntrySchema<"experience">
 } & { render(): Render[".md"] };
+"desjardins.fr.md": {
+	id: "desjardins.fr.md";
+  slug: "desjardinsfr";
+  body: string;
+  collection: "experience";
+  data: InferEntrySchema<"experience">
+} & { render(): Render[".md"] };
+"desjardins.md": {
+	id: "desjardins.md";
+  slug: "desjardins";
+  body: string;
+  collection: "experience";
+  data: InferEntrySchema<"experience">
+} & { render(): Render[".md"] };
 "mdf.fr.md": {
 	id: "mdf.fr.md";
   slug: "mdffr";

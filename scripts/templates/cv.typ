@@ -114,12 +114,14 @@
       #grid(
         columns: (1fr, auto),
         [
-          #text(weight: "bold", size: 12pt, fill: accent, exp.company)
+          #text(weight: "bold", size: 11pt, fill: accent, exp.company)
+          #h(4pt)
+          #text(size: 10pt, fill: text-light, "—")
+          #h(4pt)
+          #text(size: 10.5pt, weight: "medium", fill: text-secondary, exp.title)
         ],
         align(right, text(size: 10pt, fill: text-light, weight: "medium", exp.dates)),
       )
-      #v(-2pt)
-      #text(size: 10.5pt, weight: "medium", fill: text-secondary, exp.title)
 
       #if exp.at("description", default: none) != none {
         v(2pt)
