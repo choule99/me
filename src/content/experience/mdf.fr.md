@@ -18,7 +18,7 @@ C'était mon premier poste professionnel à temps plein, où je me suis concentr
 
 J'ai obtenu mon diplôme à la mi-2003 dans un marché de l'emploi difficile suite à l'éclatement de la bulle technologique. De nombreux diplômés talentueux peinaient à trouver des postes. J'ai été l'un des rares chanceux embauchés après mon stage, rejoignant Mediagrif comme développeur Java pour une suite de sites de commerce électronique.
 
-Ce premier poste a été un cours intensif pour devenir un ingénieur professionnel. L'école m'avait donné des bases, mais le milieu de travail m'a appris à livrer des logiciels de qualité production, à collaborer efficacement et à développer de bonnes habitudes d'ingénierie. J'ai eu la chance d'avoir des mentors qui ont façonné le début de ma carrière ; leurs conseils ont fait de moi un meilleur développeur, et je leur en suis toujours reconnaissant.
+Ce premier poste a été un cours intensif pour devenir un développeur professionnel. L'école m'avait donné des bases, mais le milieu de travail m'a appris à livrer des logiciels de qualité production, à collaborer efficacement et à développer de bonnes habitudes d'ingénierie. J'ai eu la chance d'avoir des mentors qui ont façonné le début de ma carrière ; leurs conseils ont fait de moi un meilleur développeur, et je leur en suis toujours reconnaissant.
 
 ### Responsabilités
 

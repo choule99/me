@@ -17,7 +17,7 @@ const variants = [
 
     location: "Montreal, QC",
     phone: "450.723.3075",
-    summary: "Senior hands-on software engineer with deep experience delivering production-ready software across the full stack — from Spring Boot backends and Angular frontends to native iOS and Android clients. Strong focus on stability, testing, and pragmatic architecture in both enterprise and product environments.",
+    summary: "Senior hands-on software developer with deep experience delivering production-ready software across the full stack — from Spring Boot backends and Angular frontends to native iOS and Android clients. Strong focus on stability, testing, and pragmatic architecture in both enterprise and product environments.",
     accomplishments: [
       "Led a production iOS app serving 200,000+ DAU with 99.999% crash-free rate across a 450K-line Swift codebase",
       "Introduced iOS snapshot testing at Desjardins (0% to 77% coverage) and cut code analysis warnings from 600 to 10",
@@ -142,7 +142,7 @@ const variants = [
 
     location: "Montreal, QC",
     phone: "450.723.3075",
-    summary: "Senior hands-on iOS engineer with deep experience building reliable, scalable mobile products on Apple platforms. Passionate about code quality, CI/CD automation, and emerging technologies like visionOS, with a strong focus on stability, testing, and pragmatic architecture.",
+    summary: "Senior hands-on iOS developer with deep experience building reliable, scalable mobile products on Apple platforms. Passionate about code quality, CI/CD automation, and emerging technologies like visionOS, with a strong focus on stability, testing, and pragmatic architecture.",
     accomplishments: [
       "Stabilized a 450,000-line Swift codebase (200,000 DAU): Achieved 99.999% crash-free session rate and accelerated release cadence from 1/week to 4/day.",
       "Introduced iOS snapshot testing at Desjardins (0% to 77% coverage) and cut code analysis warnings from 600 to 10.",
@@ -261,13 +261,13 @@ const variants = [
   {
     id: "Architect",
     name: "Claude Houle",
-    title: "Software Architect & Technical Leader",
+    title: "Principal Software Developer & Architect",
     email: "claude.houle@gmail.com",
     web: "choule99.github.io/me",
 
     location: "Montreal, QC",
     phone: "450.723.3075",
-    summary: "Senior hands-on software architect with deep experience designing and delivering systems across backend, mobile, and web. Combines technical breadth with a product-minded approach — aligning engineering with business outcomes through pragmatic architecture, mentorship, and cross-functional collaboration.",
+    summary: "Hands-on principal software developer and architect with deep experience designing and delivering systems across backend, mobile, and web. Combines technical breadth with a product-minded approach — aligning engineering with business outcomes through pragmatic architecture, mentorship, and cross-functional collaboration.",
     accomplishments: [
       "Transformed an 8-person iOS team into a high-performing unit — crash-free rate to 99.999%, deployments from 1/week to 4/day, build speeds improved 50%",
       "Introduced iOS snapshot testing at Desjardins (0% to 77% coverage) and cut code analysis warnings from 600 to 10",
@@ -330,7 +330,7 @@ const variants = [
         bullets: [
           "Technical Standardization: Designed shared iOS framework for 15+ client projects — reduced code duplication and development effort by 50%",
           "Process Improvement: Identified communication gaps between teams; established processes and tools improving alignment with product and UX",
-          "Team Development: Invested in mentorship and knowledge-sharing sessions, developing junior engineers into independent contributors",
+          "Team Development: Invested in mentorship and knowledge-sharing sessions, growing junior developers into independent contributors",
         ],
       },
       {
@@ -387,13 +387,13 @@ const variants = [
   {
     id: "JavaDeveloper",
     name: "Claude Houle",
-    title: "Senior Java Developer & Backend Engineer",
+    title: "Senior Java & Backend Developer",
     email: "claude.houle@gmail.com",
     web: "choule99.github.io/me",
 
     location: "Montreal, QC",
     phone: "450.723.3075",
-    summary: "Senior hands-on backend engineer with deep experience building enterprise Java systems, microservices architectures, and high-throughput data platforms. Strong focus on reliability, stability, testing, and pragmatic architecture across the Spring ecosystem and distributed systems.",
+    summary: "Senior hands-on backend developer with deep experience building enterprise Java systems, microservices architectures, and high-throughput data platforms. Strong focus on reliability, stability, testing, and pragmatic architecture across the Spring ecosystem and distributed systems.",
     accomplishments: [
       "Architected and delivered the Ibiza travel platform rebuild at Accovia — Java/Spring/Hibernate backend serving major travel operators, delivered on time after critical client recovery",
       "Built backend services for 8D Technologies' Solstice platform — Java system processing real-time events from Bixi bike-sharing kiosks deployed across cities worldwide",
@@ -455,7 +455,7 @@ const variants = [
         company: "8D Technologies",
         title: "Back-End Java Developer → iOS Developer",
         dates: "2009 — 2013",
-        description: "Backend engineer for urban mobility systems (Bixi). Built event-driven Java services processing real-time data from bike-sharing kiosks deployed across major cities.",
+        description: "Backend developer for urban mobility systems (Bixi). Built event-driven Java services processing real-time data from bike-sharing kiosks deployed across major cities.",
         bullets: [
           "Event-Driven Services: Built Java services for Solstice using event-driven architecture — real-time transaction processing, station state management, and availability APIs",
           "Data Pipelines: Designed high-throughput pipelines processing telemetry from solar-powered POS kiosks (London, NYC) — event sourcing for station state tracking and availability",
@@ -494,7 +494,7 @@ const variants = [
   {
     id: "JavaDeveloper-FR",
     name: "Claude Houle",
-    title: "Développeur Java sénior & Ingénieur backend",
+    title: "Développeur Java et backend sénior",
     email: "claude.houle@gmail.com",
     web: "choule99.github.io/me",
     location: "Montréal, QC",
@@ -513,7 +513,7 @@ const variants = [
       description: "Diplôme d'études collégiales (DEC) de trois ans couvrant le C, C++, JavaScript, SQL, Linux et l'informatique appliquée.",
       capstone: "Projet de fin d'études : Réalisation technique d'un site Internet (e-commerce) pour une entreprise.",
     },
-    summary: "Ingénieur backend sénior avec une expérience approfondie dans la construction de systèmes Java d'entreprise, d'architectures microservices et de plateformes de données à haut débit. Accent marqué sur la fiabilité, la stabilité, les tests et une architecture pragmatique à travers l'écosystème Spring et les systèmes distribués.",
+    summary: "Développeur backend sénior avec une expérience approfondie dans la construction de systèmes Java d'entreprise, d'architectures microservices et de plateformes de données à haut débit. Accent marqué sur la fiabilité, la stabilité, les tests et une architecture pragmatique à travers l'écosystème Spring et les systèmes distribués.",
     accomplishments: [
       "Conçu et livré la reconstruction de la plateforme de voyage Ibiza chez Accovia — backend Java/Spring/Hibernate servant les principaux opérateurs de voyage, livré à temps après un redressement client critique",
       "Construit les services backend de la plateforme Solstice de 8D Technologies — système Java traitant les événements en temps réel des kiosques de vélo-partage Bixi déployés dans des villes à travers le monde",
@@ -575,7 +575,7 @@ const variants = [
         company: "8D Technologies",
         title: "Développeur Java back-end → Développeur iOS",
         dates: "2009 — 2013",
-        description: "Ingénieur backend pour systèmes de mobilité urbaine (Bixi). Construction de services Java événementiels traitant les données en temps réel des kiosques de vélo-partage déployés dans les grandes villes.",
+        description: "Développeur backend pour systèmes de mobilité urbaine (Bixi). Construction de services Java événementiels traitant les données en temps réel des kiosques de vélo-partage déployés dans les grandes villes.",
         bullets: [
           "Services événementiels : Construction des services Java pour Solstice avec architecture événementielle — traitement transactionnel en temps réel, gestion d'état des stations et APIs de disponibilité",
           "Pipelines de données : Conception de pipelines à haut débit traitant la télémétrie des kiosques solaires (Londres, New York) — event sourcing pour le suivi d'état et de disponibilité des stations",
@@ -630,7 +630,7 @@ const variants = [
       description: "Diplôme d'études collégiales (DEC) de trois ans couvrant le C, C++, JavaScript, SQL, Linux et l'informatique appliquée.",
       capstone: "Projet de fin d'études : Réalisation technique d'un site Internet (e-commerce) pour une entreprise.",
     },
-    summary: "Ingénieur logiciel sénior avec une expérience approfondie dans la livraison de logiciels de production sur l'ensemble de la pile — des backends Spring Boot et frontends Angular aux clients natifs iOS et Android. Accent marqué sur la stabilité, les tests et une architecture pragmatique en environnements d'entreprise et produit.",
+    summary: "Développeur logiciel sénior avec une expérience approfondie dans la livraison de logiciels de production sur l'ensemble de la pile — des backends Spring Boot et frontends Angular aux clients natifs iOS et Android. Accent marqué sur la stabilité, les tests et une architecture pragmatique en environnements d'entreprise et produit.",
     accomplishments: [
       "Dirigé une application iOS en production servant plus de 200 000 utilisateurs actifs quotidiens avec un taux sans plantage de 99,999 % sur une base de code Swift de 450K lignes",
       "Introduit les tests de snapshot iOS chez Desjardins (couverture de 0 % à 77 %) ; avertissements réduits de 600 à 10",
@@ -768,7 +768,7 @@ const variants = [
       description: "Diplôme d'études collégiales (DEC) de trois ans couvrant le C, C++, JavaScript, SQL, Linux et l'informatique appliquée.",
       capstone: "Projet de fin d'études : Réalisation technique d'un site Internet (e-commerce) pour une entreprise.",
     },
-    summary: "Ingénieur iOS sénior avec une expérience approfondie dans la création de produits mobiles fiables et évolutifs sur les plateformes Apple. Passionné par la qualité du code, l'automatisation CI/CD et les technologies émergentes comme visionOS, avec un accent marqué sur la stabilité, les tests et une architecture pragmatique.",
+    summary: "Développeur iOS sénior avec une expérience approfondie dans la création de produits mobiles fiables et évolutifs sur les plateformes Apple. Passionné par la qualité du code, l'automatisation CI/CD et les technologies émergentes comme visionOS, avec un accent marqué sur la stabilité, les tests et une architecture pragmatique.",
     accomplishments: [
       "Stabilisé une base de code Swift de 450 000 lignes (200 000 DAU) : Atteint un taux de sessions sans incident de 99,999 % et accéléré la cadence de mise en production de 1/semaine à 4/jour.",
       "Introduit les tests de snapshot iOS chez Desjardins (couverture de 0 % à 77 %) ; avertissements réduits de 600 à 10.",
@@ -887,7 +887,7 @@ const variants = [
   {
     id: "Architect-FR",
     name: "Claude Houle",
-    title: "Architecte logiciel & Leader technique",
+    title: "Développeur logiciel principal & Architecte",
     email: "claude.houle@gmail.com",
     web: "choule99.github.io/me",
     location: "Montréal, QC",
@@ -906,7 +906,7 @@ const variants = [
       description: "Diplôme d'études collégiales (DEC) de trois ans couvrant le C, C++, JavaScript, SQL, Linux et l'informatique appliquée.",
       capstone: "Projet de fin d'études : Réalisation technique d'un site Internet (e-commerce) pour une entreprise.",
     },
-    summary: "Architecte logiciel sénior avec une expérience approfondie dans la conception et la livraison de systèmes backend, mobiles et web. Combine une vaste expertise technique avec une approche orientée produit — alignant l'ingénierie avec les objectifs d'affaires à travers une architecture pragmatique, le mentorat et la collaboration interfonctionnelle.",
+    summary: "Développeur principal et architecte avec une vaste expérience dans la conception et la livraison de systèmes backend, mobiles et web. Combine expertise technique et approche orientée produit — alignant l'ingénierie avec les objectifs d'affaires à travers une architecture pragmatique, le mentorat et la collaboration interfonctionnelle.",
     accomplishments: [
       "Transformé une équipe iOS de 8 personnes en une unité hautement performante — taux sans plantage à 99,999 %, déploiements de 1/semaine à 4/jour, vitesse de compilation améliorée de 50 %",
       "Introduit les tests de snapshot iOS chez Desjardins (couverture de 0 % à 77 %) ; avertissements réduits de 600 à 10",

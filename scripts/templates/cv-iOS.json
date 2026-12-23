@@ -5,7 +5,7 @@
   "web": "choule99.github.io/me",
   "location": "Montreal, QC",
   "phone": "450.723.3075",
-  "summary": "Senior hands-on iOS engineer with deep experience building reliable, scalable mobile products on Apple platforms. Passionate about code quality, CI/CD automation, and emerging technologies like visionOS, with a strong focus on stability, testing, and pragmatic architecture.",
+  "summary": "Senior hands-on iOS developer with deep experience building reliable, scalable mobile products on Apple platforms. Passionate about code quality, CI/CD automation, and emerging technologies like visionOS, with a strong focus on stability, testing, and pragmatic architecture.",
   "accomplishments": [
     "Stabilized a 450,000-line Swift codebase (200,000 DAU): Achieved 99.999% crash-free session rate and accelerated release cadence from 1/week to 4/day.",
     "Introduced iOS snapshot testing at Desjardins (0% to 77% coverage) and cut code analysis warnings from 600 to 10.",

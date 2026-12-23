@@ -15,7 +15,7 @@ description: "Led technical architecture and team development across 15+ client 
 
 **Process Improvement** — Identified communication gaps between teams; established processes and collaboration tools that improved alignment with product management and UX design.
 
-**Team Development** — Invested in mentorship and knowledge-sharing sessions, developing junior engineers into independent contributors.
+**Team Development** — Invested in mentorship and knowledge-sharing sessions, growing junior developers into independent contributors.
 
 ### Responsibilities
 

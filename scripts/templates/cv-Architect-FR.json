@@ -1,6 +1,6 @@
 {
   "name": "Claude Houle",
-  "title": "Architecte logiciel & Leader technique",
+  "title": "Développeur logiciel principal & Architecte",
   "email": "claude.houle@gmail.com",
   "web": "choule99.github.io/me",
   "location": "Montréal, QC",
@@ -19,7 +19,7 @@
     "description": "Diplôme d'études collégiales (DEC) de trois ans couvrant le C, C++, JavaScript, SQL, Linux et l'informatique appliquée.",
     "capstone": "Projet de fin d'études : Réalisation technique d'un site Internet (e-commerce) pour une entreprise."
   },
-  "summary": "Architecte logiciel sénior avec une expérience approfondie dans la conception et la livraison de systèmes backend, mobiles et web. Combine une vaste expertise technique avec une approche orientée produit — alignant l'ingénierie avec les objectifs d'affaires à travers une architecture pragmatique, le mentorat et la collaboration interfonctionnelle.",
+  "summary": "Développeur principal et architecte avec une vaste expérience dans la conception et la livraison de systèmes backend, mobiles et web. Combine expertise technique et approche orientée produit — alignant l'ingénierie avec les objectifs d'affaires à travers une architecture pragmatique, le mentorat et la collaboration interfonctionnelle.",
   "accomplishments": [
     "Transformé une équipe iOS de 8 personnes en une unité hautement performante — taux sans plantage à 99,999 %, déploiements de 1/semaine à 4/jour, vitesse de compilation améliorée de 50 %",
     "Introduit les tests de snapshot iOS chez Desjardins (couverture de 0 % à 77 %) ; avertissements réduits de 600 à 10",

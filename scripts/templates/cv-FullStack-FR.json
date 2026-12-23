@@ -19,7 +19,7 @@
     "description": "Diplôme d'études collégiales (DEC) de trois ans couvrant le C, C++, JavaScript, SQL, Linux et l'informatique appliquée.",
     "capstone": "Projet de fin d'études : Réalisation technique d'un site Internet (e-commerce) pour une entreprise."
   },
-  "summary": "Ingénieur logiciel sénior avec une expérience approfondie dans la livraison de logiciels de production sur l'ensemble de la pile — des backends Spring Boot et frontends Angular aux clients natifs iOS et Android. Accent marqué sur la stabilité, les tests et une architecture pragmatique en environnements d'entreprise et produit.",
+  "summary": "Développeur logiciel sénior avec une expérience approfondie dans la livraison de logiciels de production sur l'ensemble de la pile — des backends Spring Boot et frontends Angular aux clients natifs iOS et Android. Accent marqué sur la stabilité, les tests et une architecture pragmatique en environnements d'entreprise et produit.",
   "accomplishments": [
     "Dirigé une application iOS en production servant plus de 200 000 utilisateurs actifs quotidiens avec un taux sans plantage de 99,999 % sur une base de code Swift de 450K lignes",
     "Introduit les tests de snapshot iOS chez Desjardins (couverture de 0 % à 77 %) ; avertissements réduits de 600 à 10",

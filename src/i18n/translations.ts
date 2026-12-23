@@ -1,8 +1,8 @@
 export const translations = {
   en: {
     // Meta
-    "meta.title": "Claude Houle - Senior Software Engineer",
-    "meta.description": "Senior software engineer with deep experience designing and delivering systems across backend, mobile, and web. Focused on hands-on development, technical mentorship, and cross-functional collaboration.",
+    "meta.title": "Claude Houle - Principal Software Developer",
+    "meta.description": "Principal software developer with deep experience designing and delivering systems across backend, mobile, and web. Focused on hands-on development, technical mentorship, and cross-functional collaboration.",
 
     // Nav
     "nav.goals": "Goals",
@@ -17,8 +17,8 @@ export const translations = {
     "common.showLess": "Show less",
 
     // Hero
-    "hero.title": "Senior Software Engineer",
-    "hero.bio": "I ship reliable mobile and backend software, raise code quality, and mentor the teams behind it — hands-on, for more than 20 years.",
+    "hero.title": "Principal Software Developer",
+    "hero.bio": "I set technical direction, raise engineering standards, mentor the teams around me, and still ship production code after more than 20 years.",
     "hero.downloadCv": "Download CV",
     "hero.email": "Email",
 
@@ -40,7 +40,7 @@ export const translations = {
     "goals.lookingFor.p1": "I am seeking a company, team, or product to which I can make a long-term commitment.",
     "goals.lookingFor.p2": "The architectural mindset required for a multi-year project is entirely different from short-term engagements — the types of decisions whose impact becomes evident over months or even years.",
     "goals.approach": "How I Work",
-    "goals.approach.p1": "I engage early with product discovery and design to translate user needs and business goals into clear, testable requirements — partnering with product managers and designers to balance technical feasibility, UX quality, and time-to-value. I invest heavily in mentorship, having guided junior engineers into independent contributors and mentored engineers across time zones.",
+    "goals.approach.p1": "I engage early with product discovery and design to translate user needs and business goals into clear, testable requirements — partnering with product managers and designers to balance technical feasibility, UX quality, and time-to-value. I invest heavily in mentorship, having guided junior developers into independent contributors and mentored developers across time zones.",
 
     // Projects
     "projects.badge": "Key Accomplishments",
@@ -141,7 +141,7 @@ export const translations = {
     "story.collegeQuote": "\"There is always something to learn, always something to discover, and to maintain that edge, you need to practice constantly.\"",
     "story.internship": "Internship / First Job",
     "story.internshipP1": "I graduated during a difficult job market following the dot-com bubble burst. Many talented graduates struggled to find roles. I was one of the fortunate few hired after my internship, joining Mediagrif as a Java developer for a suite of e-commerce sites.",
-    "story.internshipP2": "That first role was a crash course in becoming a professional engineer. School provided foundations, but the workplace taught me how to deliver production-grade software, collaborate effectively, and build good engineering habits. I was especially lucky to have mentors who shaped my early career; their guidance made me a better developer, and I remain grateful for their mentorship.",
+    "story.internshipP2": "That first role was a crash course in becoming a professional developer. School provided foundations, but the workplace taught me how to deliver production-grade software, collaborate effectively, and build good engineering habits. I was especially lucky to have mentors who shaped my early career; their guidance made me a better developer, and I remain grateful for their mentorship.",
     "story.expanding": "Expanding Beyond Backend",
     "story.expandingP1": "For the first several years of my career, I worked as a back-end Java developer, using technologies like J2EE, Spring Framework, Hibernate, Apache ActiveMQ, and more. I built strong foundations in enterprise architecture, but I was eager to expand my capabilities into new domains.",
     "story.expandingP2": "When Apple released the iPhone and opened up the iOS SDK, I embraced the opportunity to explore something new. I had already switched to a Mac at home, so installing Xcode and learning Objective-C was an accessible next step - though it required a major mindset shift. After years of Java's garbage collection, returning to manual memory management felt like a step backward.",
@@ -167,7 +167,7 @@ export const translations = {
     "misc.openSource": "Open-Source vs Copyrighted Work",
     "misc.openSourceValue": "I am favorable to open-source software in general. I just did not have many opportunities to contribute in a meaningful way to such projects in my career beyond a bug report or a random patch file. I'd say that 99.99% of the code I did in my career is covered by some kind of copyright that prevents me from showcasing it.",
     "misc.leetcode": "A Thought on LeetCode",
-    "misc.leetcodeValue": "I've met developers who excelled at LeetCode yet struggled to deliver production software, and great engineers who could barely solve a medium-difficulty problem. LeetCode is a game — it measures pattern recognition and algorithmic puzzle-solving under time pressure, not the skills that actually make someone an effective software engineer: designing maintainable systems, debugging production issues, mentoring teammates, making pragmatic trade-offs, and shipping reliable software. It has its place, but it is not a true measure of a developer's worth.",
+    "misc.leetcodeValue": "I've met developers who excelled at LeetCode yet struggled to deliver production software, and great ones who could barely solve a medium-difficulty problem. LeetCode is a game — it measures pattern recognition and algorithmic puzzle-solving under time pressure, not the skills that actually make someone an effective software developer: designing maintainable systems, debugging production issues, mentoring teammates, making pragmatic trade-offs, and shipping reliable software. It has its place, but it is not a true measure of a developer's worth.",
 
     // Footer
     "footer.title": "Let's Connect",
@@ -177,8 +177,8 @@ export const translations = {
 
   fr: {
     // Meta
-    "meta.title": "Claude Houle - Ingénieur logiciel sénior",
-    "meta.description": "Ingénieur logiciel sénior avec une expérience approfondie dans la conception et la livraison de systèmes backend, mobiles et web. Accent sur le développement hands-on, le mentorat technique et la collaboration interfonctionnelle.",
+    "meta.title": "Claude Houle - Développeur logiciel principal",
+    "meta.description": "Développeur logiciel principal avec une expérience approfondie dans la conception et la livraison de systèmes backend, mobiles et web. Accent sur le développement hands-on, le mentorat technique et la collaboration interfonctionnelle.",
 
     // Nav
     "nav.goals": "Objectifs",
@@ -193,8 +193,8 @@ export const translations = {
     "common.showLess": "Voir moins",
 
     // Hero
-    "hero.title": "Ingénieur logiciel sénior",
-    "hero.bio": "Je livre des logiciels mobiles et backend fiables, j'élève la qualité du code et je mentore les équipes qui les construisent — les mains dans le code depuis plus de 20 ans.",
+    "hero.title": "Développeur logiciel principal",
+    "hero.bio": "Je donne l'orientation technique, j'élève les standards de développement, je mentore les équipes qui m'entourent et je livre encore du code en production après plus de 20 ans.",
     "hero.downloadCv": "Télécharger le CV",
     "hero.email": "Courriel",
 
@@ -216,7 +216,7 @@ export const translations = {
     "goals.lookingFor.p1": "Je recherche une entreprise, une équipe ou un produit auquel je peux m'engager à long terme.",
     "goals.lookingFor.p2": "L'état d'esprit architectural requis pour un projet pluriannuel est entièrement différent des engagements courts — le type de décisions dont l'impact ne devient évident qu'après des mois, voire des années.",
     "goals.approach": "Mon approche",
-    "goals.approach.p1": "Je m'implique tôt dans la découverte produit et le design pour traduire les besoins utilisateurs et objectifs d'affaires en exigences claires et testables — en collaboration avec les gestionnaires de produit et designers pour équilibrer faisabilité technique, qualité UX et délai de mise en valeur. J'investis fortement dans le mentorat, ayant guidé des ingénieurs juniors vers l'autonomie et mentoré des ingénieurs à travers les fuseaux horaires.",
+    "goals.approach.p1": "Je m'implique tôt dans la découverte produit et le design pour traduire les besoins utilisateurs et objectifs d'affaires en exigences claires et testables — en collaboration avec les gestionnaires de produit et designers pour équilibrer faisabilité technique, qualité UX et délai de mise en valeur. J'investis fortement dans le mentorat, ayant guidé des développeurs juniors vers l'autonomie et mentoré des développeurs à travers les fuseaux horaires.",
 
     // Projects
     "projects.badge": "Réalisations clés",
@@ -317,7 +317,7 @@ export const translations = {
     "story.collegeQuote": "« Il y a toujours quelque chose à apprendre, toujours quelque chose à découvrir, et pour garder cette longueur d'avance, il faut pratiquer constamment. »",
     "story.internship": "Stage / Premier emploi",
     "story.internshipP1": "J'ai obtenu mon diplôme dans un marché de l'emploi difficile suite à l'éclatement de la bulle technologique. De nombreux diplômés talentueux peinaient à trouver des postes. J'ai été l'un des rares chanceux embauchés après mon stage, rejoignant Mediagrif comme développeur Java pour une suite de sites de commerce électronique.",
-    "story.internshipP2": "Ce premier poste a été un cours intensif pour devenir un ingénieur professionnel. L'école m'avait donné des bases, mais le milieu de travail m'a appris à livrer des logiciels de qualité production, à collaborer efficacement et à développer de bonnes habitudes d'ingénierie. J'ai eu la chance d'avoir des mentors qui ont façonné le début de ma carrière ; leurs conseils ont fait de moi un meilleur développeur, et je leur en suis toujours reconnaissant.",
+    "story.internshipP2": "Ce premier poste a été un cours intensif pour devenir un développeur professionnel. L'école m'avait donné des bases, mais le milieu de travail m'a appris à livrer des logiciels de qualité production, à collaborer efficacement et à développer de bonnes habitudes d'ingénierie. J'ai eu la chance d'avoir des mentors qui ont façonné le début de ma carrière ; leurs conseils ont fait de moi un meilleur développeur, et je leur en suis toujours reconnaissant.",
     "story.expanding": "Au-delà du backend",
     "story.expandingP1": "Pendant les premières années de ma carrière, j'ai travaillé comme développeur Java backend, utilisant des technologies comme J2EE, Spring Framework, Hibernate, Apache ActiveMQ, et plus encore. J'ai bâti de solides bases en architecture d'entreprise, mais j'étais impatient d'élargir mes compétences vers de nouveaux domaines.",
     "story.expandingP2": "Quand Apple a lancé l'iPhone et ouvert le SDK iOS, j'ai saisi l'opportunité d'explorer quelque chose de nouveau. J'avais déjà adopté un Mac à la maison, donc installer Xcode et apprendre l'Objective-C était une étape accessible — bien que cela ait nécessité un changement de mentalité majeur. Après des années de ramasse-miettes Java, revenir à la gestion manuelle de la mémoire donnait l'impression de reculer.",
@@ -343,7 +343,7 @@ export const translations = {
     "misc.openSource": "Code libre vs travail sous droit d'auteur",
     "misc.openSourceValue": "Je suis favorable au logiciel libre en général. Je n'ai simplement pas eu beaucoup d'occasions de contribuer de manière significative à de tels projets dans ma carrière au-delà d'un rapport de bogue ou d'un fichier de correctif. Je dirais que 99,99 % du code que j'ai écrit dans ma carrière est couvert par un droit d'auteur qui m'empêche de le présenter.",
     "misc.leetcode": "Une réflexion sur LeetCode",
-    "misc.leetcodeValue": "J'ai rencontré des développeurs brillants à LeetCode qui peinaient à livrer du logiciel en production, et d'excellents ingénieurs incapables de résoudre un problème de difficulté moyenne. LeetCode est un jeu — il mesure la reconnaissance de patterns et la résolution d'énigmes algorithmiques sous pression, pas les compétences qui font un ingénieur logiciel efficace : concevoir des systèmes maintenables, déboguer des problèmes en production, mentorer ses coéquipiers, faire des compromis pragmatiques et livrer du logiciel fiable. Ça a sa place, mais ce n'est pas une vraie mesure de la valeur d'un développeur.",
+    "misc.leetcodeValue": "J'ai rencontré des développeurs brillants à LeetCode qui peinaient à livrer du logiciel en production, et d'excellents développeurs incapables de résoudre un problème de difficulté moyenne. LeetCode est un jeu — il mesure la reconnaissance de patterns et la résolution d'énigmes algorithmiques sous pression, pas les compétences qui font un développeur logiciel efficace : concevoir des systèmes maintenables, déboguer des problèmes en production, mentorer ses coéquipiers, faire des compromis pragmatiques et livrer du logiciel fiable. Ça a sa place, mais ce n'est pas une vraie mesure de la valeur d'un développeur.",
 
     // Footer
     "footer.title": "Restons en contact",

@@ -1,11 +1,11 @@
 {
   "name": "Claude Houle",
-  "title": "Senior Java Developer & Backend Engineer",
+  "title": "Senior Java & Backend Developer",
   "email": "claude.houle@gmail.com",
   "web": "choule99.github.io/me",
   "location": "Montreal, QC",
   "phone": "450.723.3075",
-  "summary": "Senior hands-on backend engineer with deep experience building enterprise Java systems, microservices architectures, and high-throughput data platforms. Strong focus on reliability, stability, testing, and pragmatic architecture across the Spring ecosystem and distributed systems.",
+  "summary": "Senior hands-on backend developer with deep experience building enterprise Java systems, microservices architectures, and high-throughput data platforms. Strong focus on reliability, stability, testing, and pragmatic architecture across the Spring ecosystem and distributed systems.",
   "accomplishments": [
     "Architected and delivered the Ibiza travel platform rebuild at Accovia — Java/Spring/Hibernate backend serving major travel operators, delivered on time after critical client recovery",
     "Built backend services for 8D Technologies' Solstice platform — Java system processing real-time events from Bixi bike-sharing kiosks deployed across cities worldwide",
@@ -153,7 +153,7 @@
       "company": "8D Technologies",
       "title": "Back-End Java Developer → iOS Developer",
       "dates": "2009 — 2013",
-      "description": "Backend engineer for urban mobility systems (Bixi). Built event-driven Java services processing real-time data from bike-sharing kiosks deployed across major cities.",
+      "description": "Backend developer for urban mobility systems (Bixi). Built event-driven Java services processing real-time data from bike-sharing kiosks deployed across major cities.",
       "bullets": [
         "Event-Driven Services: Built Java services for Solstice using event-driven architecture — real-time transaction processing, station state management, and availability APIs",
         "Data Pipelines: Designed high-throughput pipelines processing telemetry from solar-powered POS kiosks (London, NYC) — event sourcing for station state tracking and availability",
