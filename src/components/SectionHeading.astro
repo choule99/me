@@ -1,0 +1,14 @@
+---
+interface Props {
+  label: string;
+  subtitle?: string;
+}
+
+const { label, subtitle } = Astro.props;
+---
+
+<div class="text-center mb-10 md:mb-12">
+  <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-gray-900">{label}</h2>
+  <div class="mx-auto mt-4 h-1 w-12 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600"></div>
+  {subtitle && <p class="mt-5 text-gray-600 max-w-2xl mx-auto">{subtitle}</p>}
+</div>

@@ -3,6 +3,7 @@ company: "Spiria Digital"
 title: "Développeur logiciel sénior"
 dates: "2013 - 2019"
 order: 3
+logo: "../../assets/logos/spiria.png"
 lang: "fr"
 description: "Développeur sénior responsable de la conception et de l'évolution des architectures selon les exigences clients d'entreprise. Direction de la découverte technique, analyse des exigences et livraison."
 ---

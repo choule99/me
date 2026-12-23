@@ -3,6 +3,7 @@ company: "Compuware Montréal"
 title: "Consultant Java (Morgan Stanley)"
 dates: "2005 - 2007"
 order: 6
+logo: "../../assets/logos/compuware.png"
 lang: "fr"
 description: "Architecture de migration : Projet Libra — migration mainframe vers Java sous exigences de conformité financière ; équipe distribuée mondialement."
 ---

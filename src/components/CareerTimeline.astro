@@ -1,0 +1,41 @@
+---
+import type { Locale, TranslationKey } from '../i18n/translations';
+import { t } from '../i18n/utils';
+
+interface Props {
+  lang: Locale;
+}
+
+interface Phase {
+  start: number;
+  end: number | null;
+  label: TranslationKey;
+  companies: string;
+  color: string;
+}
+
+const { lang } = Astro.props;
+const currentYear = new Date().getFullYear();
+
+const phases: Phase[] = [
+  { start: 2003, end: 2009, label: "timeline.backend", companies: "Mediagrif · Compuware · Accovia", color: "bg-indigo-300" },
+  { start: 2009, end: 2013, label: "timeline.transition", companies: "8D Technologies", color: "bg-indigo-400" },
+  { start: 2013, end: 2019, label: "timeline.fullstack", companies: "Spiria Digital", color: "bg-indigo-500" },
+  { start: 2019, end: null, label: "timeline.mobile", companies: "Appcom · Poka · Desjardins", color: "bg-violet-600" },
+];
+
+const years = (phase: Phase) => (phase.end ?? currentYear) - phase.start;
+const longest = Math.max(...phases.map(years));
+---
+
+<!-- Bars are proportional to the years spent in each phase -->
+<ol class="flex flex-col md:flex-row gap-5 md:gap-2 mb-12">
+  {phases.map(phase => (
+    <li class="md:basis-0 min-w-0" style={`flex-grow: ${years(phase)}; --bar: ${(years(phase) / longest) * 100}%`}>
+      <div class:list={['h-3 rounded-full w-[var(--bar)] md:w-full', phase.color]}></div>
+      <p class="mt-3 text-sm text-gray-500">{phase.start} – {phase.end ?? t(lang, "timeline.now")}</p>
+      <p class="font-semibold text-gray-900">{t(lang, phase.label)}</p>
+      <p class="text-sm text-gray-600">{phase.companies}</p>
+    </li>
+  ))}
+</ol>

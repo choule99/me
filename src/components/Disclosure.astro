@@ -1,0 +1,28 @@
+---
+interface Props {
+  moreLabel: string;
+  lessLabel: string;
+  /** Read by screen readers only, to tell apart several disclosures with the same label. */
+  context?: string;
+  centered?: boolean;
+}
+
+const { moreLabel, lessLabel, context, centered = false } = Astro.props;
+---
+
+<details class="disclosure">
+  <summary
+    class:list={[
+      'w-fit py-2 text-sm font-medium text-indigo-600 hover:text-indigo-800 cursor-pointer flex items-center gap-1 rounded transition-colors',
+      centered && 'mx-auto',
+    ]}
+  >
+    <svg class="disclosure-icon w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+    </svg>
+    <span class="disclosure-more">{moreLabel}</span>
+    <span class="disclosure-less">{lessLabel}</span>
+    {context && <span class="sr-only">: {context}</span>}
+  </summary>
+  <slot />
+</details>

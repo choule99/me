@@ -3,6 +3,7 @@ company: "Compuware Montreal"
 title: "Java Consultant (Morgan Stanley)"
 dates: "2005 - 2007"
 order: 6
+logo: "../../assets/logos/compuware.png"
 description: "Mainframe Migration: Libra project — migrated mainframe to Java under financial compliance requirements; globally distributed team."
 ---
 

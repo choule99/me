@@ -3,6 +3,7 @@ company: "Appcom"
 title: "Lead développeur mobile"
 dates: "2019 - 2021"
 order: 2
+logo: "../../assets/logos/appcom.svg"
 lang: "fr"
 description: "Direction de l'architecture technique et du développement d'équipe sur plus de 15 projets clients dans les secteurs de la santé, des médias et du commerce de détail."
 ---

@@ -11,12 +11,25 @@ export const translations = {
     "nav.experience": "Experience",
     "nav.education": "Education",
     "nav.story": "Story",
+    "nav.menu": "Menu",
+
+    "common.showMore": "Show more",
+    "common.showLess": "Show less",
 
     // Hero
     "hero.title": "Senior Software Engineer",
-    "hero.bio": "Senior hands-on software engineer with deep experience designing and delivering systems across backend, mobile, and web. I combine broad technical depth with a product-minded approach — contributing daily to production code while mentoring engineers and collaborating across teams to align engineering with business outcomes.",
+    "hero.bio": "I ship reliable mobile and backend software, raise code quality, and mentor the teams behind it — hands-on, for more than 20 years.",
     "hero.downloadCv": "Download CV",
     "hero.email": "Email",
+
+    "stats.stability.value": "99.999%",
+    "stats.stability.label": "crash-free sessions",
+    "stats.users.value": "200,000+",
+    "stats.users.label": "daily active users",
+    "stats.releases.value": "4 per day",
+    "stats.releases.label": "releases, up from 1 per week",
+    "stats.coverage.value": "0% → 77%",
+    "stats.coverage.label": "coverage with snapshot tests",
 
     // Welcome
     "welcome.text": "I personally find it very difficult to convey a full career of experience with only a 2-page resume and a 30-minute phone screen. This digital resume is my solution to that problem. I sincerely hope this page will give you better insights into who I am and what motivates me.",
@@ -31,16 +44,30 @@ export const translations = {
 
     // Projects
     "projects.badge": "Key Accomplishments",
+    "projects.desjardins.metric": "600 → 10 warnings",
+    "projects.desjardins.title": "Code Quality at Desjardins",
+    "projects.desjardins.description": "Led the use of static analysis across the iOS project, cutting warnings from 600 to 10 within a few weeks. Also introduced snapshot testing, led the integration of agentic AI in the mobile team, and used it to convert legacy Java code to Kotlin Multiplatform.",
+    "projects.visionos.metric": "1st on visionOS",
+    "projects.visionos.title": "Native Vision Pro App at Poka",
+    "projects.visionos.description": "Designed and built the 1st connected worker solution on the visionOS App Store. A demo to Apple earned Poka a Vision Pro Dev Kit.",
     "projects.poka.title": "Team Transformation at Poka",
-    "projects.poka.description": "Transformed an 8-person iOS team into a high-performing unit — crash-free rate to 99.999%, deployments from 1/week to 4/day, build speeds improved by 50%. Introduced internal tools, reusable libraries, and standardized practices.",
+    "projects.poka.metric": "50% faster builds",
+    "projects.poka.description": "Transformed an 8-person iOS team into a high-performing unit with internal tools, reusable libraries, and standardized practices — taking releases from 1/week to 4/day.",
     "projects.cae.title": "CAE Pilot Training Platform",
+    "projects.cae.metric": "3 tiers, end to end",
     "projects.cae.description": "Architected CAE's pilot training platform end-to-end at Spiria: Spring backend, Angular frontend, and native iOS client — from requirements analysis through go-to-market delivery.",
     "projects.srilanka.title": "Technical Mentorship — Global Team",
+    "projects.srilanka.metric": "20 developers",
     "projects.srilanka.description": "Provided technical mentorship, training curriculum, and code reviews for 20 developers onboarded internationally — building collaborative culture across time zones. Team operational within 3 months.",
 
     // Tech
     "tech.badge": "Technologies",
-    "tech.subtitle": "Technologies I use across the full stack to ship production software.",
+    "tech.subtitle": "The core skills I use to ship production software.",
+    "tech.since": "since",
+    "tech.core.testing": "Testing",
+    "tech.core.ai": "Agentic AI",
+    "tech.showAll": "Show all technologies",
+    "tech.showCore": "Show core skills only",
     "tech.languages": "Programming Languages",
     "tech.primary": "Primary",
     "tech.secondary": "Secondary",
@@ -79,6 +106,12 @@ export const translations = {
     "experience.badge": "Experience",
     "experience.subtitle": "A brief summary of every position I had in my career (from current to oldest)",
 
+    "timeline.backend": "Java backend",
+    "timeline.transition": "Java to iOS",
+    "timeline.fullstack": "Full-stack consulting",
+    "timeline.mobile": "Mobile engineering",
+    "timeline.now": "today",
+
     // Education
     "education.badge": "Education",
     "education.degree": "Computer Science Technology",
@@ -91,6 +124,8 @@ export const translations = {
     // Story
     "story.badge": "My Journey",
     "story.intro": "This is a brief summary of how I became a software developer, how I caught the programming bug, and how that path shaped me into a full-stack developer.",
+    "story.readMore": "Read the full story",
+    "story.readLess": "Close the story",
     "story.earlyYears": "Early Years",
     "story.earlyYearsP1": "Like many kids who grew up with early home computers, my journey with technology began with games. I was fortunate to grow up in a family where technology was part of everyday life, so I had access to game consoles and computers from an early age.",
     "story.earlyYearsP2": "I have vivid memories of playing on the ColecoVision, Atari 2600, NES, and SNES, and later discovering adventures like King's Quest and Space Quest on my dad's computer. My father tried to introduce me to programming back then, but I was more interested in playing than coding - and at seven or eight years old, I was probably a bit too young to fully appreciate it.",
@@ -152,12 +187,25 @@ export const translations = {
     "nav.experience": "Expérience",
     "nav.education": "Formation",
     "nav.story": "Parcours",
+    "nav.menu": "Menu",
+
+    "common.showMore": "Voir plus",
+    "common.showLess": "Voir moins",
 
     // Hero
     "hero.title": "Ingénieur logiciel sénior",
-    "hero.bio": "Ingénieur logiciel sénior avec une expérience approfondie dans la conception et la livraison de systèmes backend, mobiles et web. Je combine une vaste expertise technique avec une approche orientée produit — contribuant quotidiennement au code de production tout en mentorant des ingénieurs et collaborant à travers les équipes pour aligner l'ingénierie avec les objectifs d'affaires.",
+    "hero.bio": "Je livre des logiciels mobiles et backend fiables, j'élève la qualité du code et je mentore les équipes qui les construisent — les mains dans le code depuis plus de 20 ans.",
     "hero.downloadCv": "Télécharger le CV",
     "hero.email": "Courriel",
+
+    "stats.stability.value": "99,999 %",
+    "stats.stability.label": "de sessions sans plantage",
+    "stats.users.value": "200 000+",
+    "stats.users.label": "utilisateurs actifs par jour",
+    "stats.releases.value": "4 par jour",
+    "stats.releases.label": "déploiements, contre 1 par semaine",
+    "stats.coverage.value": "0 % → 77 %",
+    "stats.coverage.label": "de couverture avec les tests de snapshot",
 
     // Welcome
     "welcome.text": "Je trouve personnellement très difficile de transmettre une carrière complète d'expérience avec seulement un CV de 2 pages et un appel téléphonique de 30 minutes. Ce CV numérique est ma solution à ce problème. J'espère sincèrement que cette page vous donnera un meilleur aperçu de qui je suis et de ce qui me motive.",
@@ -172,16 +220,30 @@ export const translations = {
 
     // Projects
     "projects.badge": "Réalisations clés",
+    "projects.desjardins.metric": "600 → 10 avertissements",
+    "projects.desjardins.title": "Qualité du code chez Desjardins",
+    "projects.desjardins.description": "Direction de l'utilisation de l'analyse statique dans le projet iOS, réduisant les avertissements de 600 à 10 en quelques semaines. Également : introduction des tests de snapshot et direction de l'intégration de l'IA agentique dans l'équipe mobile, utilisée notamment pour convertir du code Java hérité vers Kotlin Multiplatform.",
+    "projects.visionos.metric": "1re sur visionOS",
+    "projects.visionos.title": "App Vision Pro native chez Poka",
+    "projects.visionos.description": "Conception et développement de la 1re solution pour travailleurs connectés sur l'App Store visionOS. Une démonstration à Apple a valu à Poka un Vision Pro Dev Kit.",
     "projects.poka.title": "Transformation d'équipe chez Poka",
-    "projects.poka.description": "Transformation d'une équipe iOS de 8 personnes en unité hautement performante — taux sans plantage à 99,999 %, déploiements de 1/semaine à 4/jour, compilation accélérée de 50 %. Introduction d'outils internes, bibliothèques réutilisables et pratiques standardisées.",
+    "projects.poka.metric": "Compilation 50 % plus rapide",
+    "projects.poka.description": "Transformation d'une équipe iOS de 8 personnes en unité hautement performante grâce à des outils internes, des bibliothèques réutilisables et des pratiques standardisées — de 1 déploiement par semaine à 4 par jour.",
     "projects.cae.title": "Plateforme de formation CAE",
+    "projects.cae.metric": "3 volets intégrés",
     "projects.cae.description": "Architecture de bout en bout de la plateforme de formation des pilotes de CAE chez Spiria : backend Spring, frontend Angular et client iOS natif — de l'analyse des exigences jusqu'à la mise en marché.",
     "projects.srilanka.title": "Mentorat technique — Équipe internationale",
+    "projects.srilanka.metric": "20 développeurs",
     "projects.srilanka.description": "Mentorat technique, programme de formation sur mesure et revues de code pour 20 développeurs intégrés à l'international — construction d'une culture collaborative à travers les fuseaux horaires. Équipe opérationnelle en 3 mois.",
 
     // Tech
     "tech.badge": "Technologies",
-    "tech.subtitle": "Technologies que j'utilise sur l'ensemble de la pile pour livrer des logiciels en production.",
+    "tech.subtitle": "Les compétences clés que j'utilise pour livrer des logiciels en production.",
+    "tech.since": "depuis",
+    "tech.core.testing": "Tests",
+    "tech.core.ai": "IA agentique",
+    "tech.showAll": "Voir toutes les technologies",
+    "tech.showCore": "Voir seulement les compétences clés",
     "tech.languages": "Langages de programmation",
     "tech.primary": "Principaux",
     "tech.secondary": "Secondaires",
@@ -220,6 +282,12 @@ export const translations = {
     "experience.badge": "Expérience",
     "experience.subtitle": "Un bref résumé de chaque poste que j'ai occupé au cours de ma carrière (du plus récent au plus ancien)",
 
+    "timeline.backend": "Backend Java",
+    "timeline.transition": "De Java à iOS",
+    "timeline.fullstack": "Consultation full-stack",
+    "timeline.mobile": "Développement mobile",
+    "timeline.now": "aujourd'hui",
+
     // Education
     "education.badge": "Formation",
     "education.degree": "Techniques de l'informatique",
@@ -232,6 +300,8 @@ export const translations = {
     // Story
     "story.badge": "Mon parcours",
     "story.intro": "Voici un bref résumé de comment je suis devenu développeur logiciel, comment j'ai attrapé la piqûre de la programmation et comment ce chemin a fait de moi un développeur full-stack.",
+    "story.readMore": "Lire toute l'histoire",
+    "story.readLess": "Refermer l'histoire",
     "story.earlyYears": "Les premières années",
     "story.earlyYearsP1": "Comme beaucoup d'enfants ayant grandi avec les premiers ordinateurs domestiques, mon parcours avec la technologie a commencé par les jeux. J'ai eu la chance de grandir dans une famille où la technologie faisait partie du quotidien, j'avais donc accès aux consoles de jeux et aux ordinateurs dès mon plus jeune âge.",
     "story.earlyYearsP2": "J'ai des souvenirs vivaces de parties sur ColecoVision, Atari 2600, NES et SNES, puis de la découverte d'aventures comme King's Quest et Space Quest sur l'ordinateur de mon père. Mon père a essayé de m'initier à la programmation à cette époque, mais j'étais plus intéressé par les jeux que par le code — et à sept ou huit ans, j'étais probablement un peu trop jeune pour vraiment apprécier.",

@@ -3,6 +3,7 @@ company: "Accovia"
 title: "Développeur Java back-end sénior"
 dates: "2007 - 2009"
 order: 5
+logo: "../../assets/logos/accovia.png"
 lang: "fr"
 description: "Développeur sénior sur le projet Ibiza — reconstruction de la plateforme de voyage avec Java/Spring/Hibernate après redressement client critique."
 ---

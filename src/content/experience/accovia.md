@@ -3,6 +3,7 @@ company: "Accovia"
 title: "Senior Back-End Java Developer"
 dates: "2007 - 2009"
 order: 5
+logo: "../../assets/logos/accovia.png"
 description: "Senior developer on the Ibiza Project — rebuilt travel platform with Java/Spring/Hibernate after critical client recovery."
 ---
 

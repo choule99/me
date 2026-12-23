@@ -3,6 +3,7 @@ company: "Appcom"
 title: "Lead Mobile Developer"
 dates: "2019 - 2021"
 order: 2
+logo: "../../assets/logos/appcom.svg"
 description: "Led technical architecture and team development across 15+ client projects in healthcare, media, and retail sectors."
 ---
 

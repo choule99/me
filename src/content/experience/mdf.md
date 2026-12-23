@@ -3,6 +3,7 @@ company: "Mediagrif"
 title: "Java Developer"
 dates: "2003 - 2005"
 order: 7
+logo: "../../assets/logos/mediagrif.svg"
 description: "Infrastructure Architecture: Built core services and reusable components on Software Infrastructure team for e-commerce products."
 ---
 

@@ -3,6 +3,7 @@ company: "Mediagrif"
 title: "Développeur Java"
 dates: "2003 - 2005"
 order: 7
+logo: "../../assets/logos/mediagrif.svg"
 lang: "fr"
 description: "Architecture d'infrastructure : Construction des services de base et composants réutilisables pour produits e-commerce."
 ---

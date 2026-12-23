@@ -4,9 +4,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Navigation from '../../components/Navigation.astro';
 import Hero from '../../components/Hero.astro';
 import SectionCard from '../../components/SectionCard.astro';
-import SectionBadge from '../../components/SectionBadge.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import ExperienceCard from '../../components/ExperienceCard.astro';
+import CareerTimeline from '../../components/CareerTimeline.astro';
+import Disclosure from '../../components/Disclosure.astro';
 import TechBadge from '../../components/TechBadge.astro';
 import Footer from '../../components/Footer.astro';
 import { getCollection } from 'astro:content';
@@ -84,18 +86,49 @@ const tools = [
   "Miro", "Excalidraw", "Figma"
 ];
 
+const coreSkills: { name: string; detail: string; since?: number }[] = [
+  { name: "Swift", detail: "SwiftUI, UIKit, Combine", since: 2015 },
+  { name: "Java", detail: "Spring Boot, Hibernate", since: 2003 },
+  { name: "Kotlin", detail: "Multiplatform, Android", since: 2017 },
+  { name: "Objective-C", detail: "iOS SDK", since: 2010 },
+  { name: "visionOS", detail: "Apple Vision Pro" },
+  { name: t(lang, "tech.core.testing"), detail: "XCTest, XCUITest, Swift Testing, JUnit" },
+  { name: "CI/CD", detail: "GitHub Actions, Fastlane, Docker" },
+  { name: t(lang, "tech.core.ai"), detail: "Claude Code, skills, MCP" },
+];
+
+// Icons: Heroicons outline paths (MIT)
 const projects = [
   {
+    metric: t(lang, "projects.desjardins.metric"),
+    title: t(lang, "projects.desjardins.title"),
+    description: t(lang, "projects.desjardins.description"),
+    icon: "M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z",
+    featured: true,
+  },
+  {
+    metric: t(lang, "projects.visionos.metric"),
+    title: t(lang, "projects.visionos.title"),
+    description: t(lang, "projects.visionos.description"),
+    icon: "M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z",
+  },
+  {
+    metric: t(lang, "projects.poka.metric"),
     title: t(lang, "projects.poka.title"),
     description: t(lang, "projects.poka.description"),
+    icon: "M13 10V3L4 14h7v7l9-11h-7z",
   },
   {
-    title: t(lang, "projects.cae.title"),
-    description: t(lang, "projects.cae.description"),
-  },
-  {
+    metric: t(lang, "projects.srilanka.metric"),
     title: t(lang, "projects.srilanka.title"),
     description: t(lang, "projects.srilanka.description"),
+    icon: "M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z",
+  },
+  {
+    metric: t(lang, "projects.cae.metric"),
+    title: t(lang, "projects.cae.title"),
+    description: t(lang, "projects.cae.description"),
+    icon: "M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10",
   },
 ];
 
@@ -202,7 +235,7 @@ const thanks = [
 
   <!-- Goals Section -->
   <SectionCard id="goals" gradient>
-    <SectionBadge label={t(lang, "goals.badge")} />
+    <SectionHeading label={t(lang, "goals.badge")} />
     <div class="prose prose-lg max-w-none">
       <h3 class="text-xl font-semibold text-gray-900 mb-4">{t(lang, "goals.lookingFor")}</h3>
       <p class="text-gray-700 leading-relaxed mb-4">
@@ -221,22 +254,57 @@ const thanks = [
 
   <!-- Projects Section -->
   <SectionCard id="projects">
-    <SectionBadge label={t(lang, "projects.badge")} />
+    <SectionHeading label={t(lang, "projects.badge")} />
     <div class="grid md:grid-cols-3 gap-6">
       {projects.map(project => (
-        <ProjectCard title={project.title} description={project.description} />
+        <ProjectCard {...project} />
       ))}
     </div>
   </SectionCard>
 
-  <!-- Tech Section -->
-  <SectionCard id="tech" gradient>
-    <SectionBadge label={t(lang, "tech.badge")} />
-    <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
-      {t(lang, "tech.subtitle")}
-    </p>
+  <!-- Experience Section -->
+  <SectionCard id="experience" gradient>
+    <SectionHeading label={t(lang, "experience.badge")} subtitle={t(lang, "experience.subtitle")} />
 
-    <div class="space-y-10">
+    <CareerTimeline lang={lang} />
+
+    <div class="relative">
+      {sortedExperiences.map(async (exp) => {
+        const { Content } = await exp.render();
+        return (
+          <ExperienceCard
+            company={exp.data.company}
+            title={exp.data.title}
+            dates={exp.data.dates}
+            logo={exp.data.logo}
+            description={exp.data.description}
+            lang={lang}
+          >
+            <div class="mt-2 text-gray-600 text-sm prose prose-sm max-w-none">
+              <Content />
+            </div>
+          </ExperienceCard>
+        );
+      })}
+    </div>
+  </SectionCard>
+
+  <!-- Tech Section -->
+  <SectionCard id="tech">
+    <SectionHeading label={t(lang, "tech.badge")} subtitle={t(lang, "tech.subtitle")} />
+
+    <ul class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+      {coreSkills.map(skill => (
+        <li class="rounded-2xl p-5 bg-indigo-50 border border-indigo-100">
+          <p class="text-lg font-semibold text-gray-900">{skill.name}</p>
+          <p class="text-sm text-gray-600 mt-1">{skill.detail}</p>
+          {skill.since && <p class="text-sm text-gray-500 mt-1">{t(lang, "tech.since")} {skill.since}</p>}
+        </li>
+      ))}
+    </ul>
+
+    <Disclosure moreLabel={t(lang, "tech.showAll")} lessLabel={t(lang, "tech.showCore")} centered>
+    <div class="space-y-10 mt-4 p-4 md:p-8 bg-gray-50 rounded-3xl">
       <!-- Programming Languages -->
       <div>
         <h3 class="text-xl font-semibold text-gray-900 mb-4">{t(lang, "tech.languages")}</h3>
@@ -422,37 +490,12 @@ const thanks = [
         </div>
       </div>
     </div>
-  </SectionCard>
-
-  <!-- Experience Section -->
-  <SectionCard id="experience">
-    <SectionBadge label={t(lang, "experience.badge")} />
-    <p class="text-center text-gray-600 mb-10 max-w-2xl mx-auto">
-      {t(lang, "experience.subtitle")}
-    </p>
-
-    <div class="relative">
-      {sortedExperiences.map(async (exp) => {
-        const { Content } = await exp.render();
-        return (
-          <ExperienceCard
-            company={exp.data.company}
-            title={exp.data.title}
-            dates={exp.data.dates}
-            description={exp.data.description}
-          >
-            <div class="mt-4 text-gray-600 text-sm prose prose-sm max-w-none">
-              <Content />
-            </div>
-          </ExperienceCard>
-        );
-      })}
-    </div>
+    </Disclosure>
   </SectionCard>
 
   <!-- Education Section -->
   <SectionCard id="education" gradient>
-    <SectionBadge label={t(lang, "education.badge")} />
+    <SectionHeading label={t(lang, "education.badge")} />
     <div class="bg-white rounded-2xl p-8 shadow-card border border-gray-100">
       <div class="text-center mb-6">
         <h3 class="text-2xl font-semibold text-gray-900 mb-2">{t(lang, "education.degree")}</h3>
@@ -469,12 +512,12 @@ const thanks = [
 
   <!-- Story Section -->
   <SectionCard id="story">
-    <SectionBadge label={t(lang, "story.badge")} />
+    <SectionHeading label={t(lang, "story.badge")} />
+    <p class="text-lg text-gray-600 text-center max-w-2xl mx-auto mb-4">
+      {t(lang, "story.intro")}
+    </p>
+    <Disclosure moreLabel={t(lang, "story.readMore")} lessLabel={t(lang, "story.readLess")} centered>
     <div class="prose prose-lg max-w-none text-gray-700">
-      <p class="text-lg text-gray-600 italic mb-8">
-        {t(lang, "story.intro")}
-      </p>
-
       <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">{t(lang, "story.earlyYears")}</h3>
       <p class="mb-6">{t(lang, "story.earlyYearsP1")}</p>
       <p class="mb-6">{t(lang, "story.earlyYearsP2")}</p>
@@ -506,11 +549,12 @@ const thanks = [
       <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">{t(lang, "story.since")}</h3>
       <p class="mb-6">{t(lang, "story.sinceP1")}</p>
     </div>
+    </Disclosure>
   </SectionCard>
 
   <!-- Thanks Section -->
   <SectionCard id="thanks" gradient>
-    <SectionBadge label={t(lang, "thanks.badge")} />
+    <SectionHeading label={t(lang, "thanks.badge")} />
     <div class="prose prose-lg max-w-none text-center mb-10">
       <p class="text-gray-600">
         {t(lang, "thanks.p1")}
@@ -520,21 +564,19 @@ const thanks = [
       </p>
     </div>
 
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+    <dl class="bg-white rounded-2xl px-6 py-2 shadow-card border border-gray-100 divide-y divide-gray-100">
       {thanks.map(group => (
-        <div class="bg-white rounded-2xl p-6 shadow-card border border-gray-100">
-          <h4 class="text-lg font-semibold text-indigo-600 mb-3">{group.company}</h4>
-          <ul class="space-y-1 text-gray-600 text-sm">
-            {group.people.map(person => <li>{person}</li>)}
-          </ul>
+        <div class="py-3 md:flex md:gap-6">
+          <dt class="md:w-44 flex-shrink-0 font-semibold text-indigo-600">{group.company}</dt>
+          <dd class="text-gray-600 text-sm leading-6">{group.people.join(" · ")}</dd>
         </div>
       ))}
-    </div>
+    </dl>
   </SectionCard>
 
   <!-- Miscellaneous Section -->
   <SectionCard id="misc">
-    <SectionBadge label={t(lang, "misc.badge")} />
+    <SectionHeading label={t(lang, "misc.badge")} />
     <div class="grid md:grid-cols-2 gap-6">
       <div class="bg-gray-50 rounded-2xl p-6">
         <h3 class="text-lg font-semibold text-gray-900 mb-4">{t(lang, "misc.languages")}</h3>

@@ -3,6 +3,7 @@ company: "Poka Inc."
 title: "Lead Developer, iOS & VisionOS"
 dates: "2021 - 2026"
 order: 1
+logo: "../../assets/logos/poka.png"
 description: "Senior developer on a connected worker platform serving 200,000+ DAU. Drove technical evolution, cross-functional alignment, and hands-on contributions across a 450K-line codebase."
 ---
 

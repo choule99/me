@@ -28,17 +28,19 @@ Output goes to `docs/` which is served by GitHub Pages at `https://choule99.gith
 
 **Content:**
 - `src/content/experience/*.md` — 7 experience entries, each with `.fr.md` variant
-- `src/content/config.ts` — Astro content collection schema (company, title, dates, order, description, lang)
+- `src/content/config.ts` — Astro content collection schema (company, title, dates, order, logo, description, lang); logos live in `src/assets/logos/`
 - `src/i18n/translations.ts` — All UI text in both languages
 - `src/i18n/utils.ts` — i18n helper utilities
 
 **Components** (`src/components/`):
 - `BaseLayout.astro` — HTML wrapper, meta tags, PostHog analytics, scroll animations
-- `Navigation.astro` — Fixed navbar (appears on scroll), language toggle
-- `Hero.astro` — Header with name, title, bio, CTA buttons
-- `SectionCard.astro` / `SectionBadge.astro` — Section wrappers and labels
+- `Navigation.astro` — Fixed navbar, language toggle; links collapse into a menu button below the `md` breakpoint
+- `Hero.astro` — Header with name, title, bio, CTA buttons, headline results
+- `SectionCard.astro` / `SectionHeading.astro` — Section wrappers and `h2` titles
+- `Disclosure.astro` — "Show more" block built on native `<details>` (experience, technologies, story)
+- `CareerTimeline.astro` — Career phases drawn as proportional bars; update when changing jobs
 - `ExperienceCard.astro` — Collapsible timeline entries
-- `ProjectCard.astro` — Project showcase cards
+- `ProjectCard.astro` — Accomplishment cards led by a metric
 - `TechBadge.astro` — Technology tags
 - `Footer.astro` — Footer with contact info
 
@@ -49,7 +51,7 @@ Output goes to `docs/` which is served by GitHub Pages at `https://choule99.gith
 - Output: `public/files/CV-*.pdf`
 
 **Page Sections** (in `src/pages/[...lang]/index.astro`):
-Hero → Welcome → Goals → Projects → Technologies → Experience → Education → Story → Thanks → Misc → Footer
+Hero → Welcome → Goals → Projects → Experience → Technologies → Education → Story → Thanks → Misc → Footer
 
 ## Key Files
 

@@ -3,6 +3,7 @@ company: "Desjardins"
 title: "Développeur iOS sénior"
 dates: "2026 - Présent"
 order: 0
+logo: "../../assets/logos/desjardins.png"
 lang: "fr"
 description: "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Développement et architecture de solutions mobiles avec Swift et Kotlin Multiplatform, avec pilotage de la stratégie de tests, de la qualité du code et de l'intégration de l'IA agentique."
 ---

@@ -3,6 +3,7 @@ company: "Spiria Digital"
 title: "Senior Software Developer"
 dates: "2013 - 2019"
 order: 3
+logo: "../../assets/logos/spiria.png"
 description: "Senior developer responsible for architecture design and evolution across enterprise client engagements. Led technical discovery, requirements analysis, and delivery."
 ---
 

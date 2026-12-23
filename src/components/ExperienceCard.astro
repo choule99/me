@@ -1,15 +1,22 @@
 ---
+import type { ImageMetadata } from 'astro';
+import Disclosure from './Disclosure.astro';
+import type { Locale } from '../i18n/translations';
+import { t } from '../i18n/utils';
+
 interface Props {
   company: string;
   title: string;
   dates: string;
   description: string;
+  logo?: ImageMetadata;
+  lang: Locale;
 }
 
-const { company, title, dates, description } = Astro.props;
+const { company, title, dates, description, logo, lang } = Astro.props;
 ---
 
-<div class="relative pl-8 pb-12 last:pb-0 group">
+<div class="relative pl-6 md:pl-8 pb-8 last:pb-0 group">
   <!-- Timeline line -->
   <div class="absolute left-0 top-2 bottom-0 w-px bg-indigo-200 group-last:hidden"></div>
 
@@ -18,67 +25,32 @@ const { company, title, dates, description } = Astro.props;
 
   <!-- Content -->
   <div class="bg-white rounded-2xl p-6 shadow-card hover:shadow-card-hover transition-shadow border border-gray-100">
-    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-3">
-      <div>
-        <h3 class="text-xl font-semibold text-gray-900">{company}</h3>
-        <p class="text-indigo-600 font-medium">{title}</p>
+    <div class="flex items-start gap-4 mb-3">
+      <!-- Company logo, or its initial when there is none (decorative: the name follows) -->
+      <div class="flex-shrink-0 w-20 md:w-28 h-12 flex items-center">
+        {logo ? (
+          <img src={logo.src} width={logo.width} height={logo.height} alt="" loading="lazy" class="w-full h-full object-contain object-left" />
+        ) : (
+          <div
+            class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white text-xl font-bold flex items-center justify-center"
+            aria-hidden="true"
+          >
+            {company.charAt(0)}
+          </div>
+        )}
       </div>
-      <span class="text-sm text-gray-500 font-medium whitespace-nowrap">{dates}</span>
+      <div class="flex-1 flex flex-col md:flex-row md:items-center md:justify-between gap-1 md:gap-4">
+        <div>
+          <h3 class="text-xl font-semibold text-gray-900">{company}</h3>
+          <p class="text-indigo-600 font-medium">{title}</p>
+        </div>
+        <span class="text-sm text-gray-500 font-medium whitespace-nowrap">{dates}</span>
+      </div>
     </div>
-    <p class="text-gray-600 leading-relaxed">{description}</p>
+    <p class="text-gray-600 leading-relaxed mb-1">{description}</p>
 
-    <!-- Collapsible details -->
-    <div class="experience-details">
-      <div class="experience-details-content overflow-hidden max-h-0 transition-[max-height] duration-300 ease-in-out">
-        <slot />
-      </div>
-      <button
-        type="button"
-        class="experience-toggle mt-3 text-sm text-indigo-600 hover:text-indigo-800 font-medium cursor-pointer flex items-center gap-1 transition-colors"
-      >
-        <svg class="experience-toggle-icon w-4 h-4 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-        </svg>
-        <span class="experience-toggle-label"></span>
-      </button>
-    </div>
+    <Disclosure moreLabel={t(lang, "common.showMore")} lessLabel={t(lang, "common.showLess")} context={company}>
+      <slot />
+    </Disclosure>
   </div>
 </div>
-
-<script>
-  function initExperienceToggles() {
-    document.querySelectorAll('.experience-details').forEach((details) => {
-      const content = details.querySelector('.experience-details-content') as HTMLElement;
-      const icon = details.querySelector('.experience-toggle-icon') as HTMLElement;
-      const label = details.querySelector('.experience-toggle-label') as HTMLElement;
-      const button = details.querySelector('.experience-toggle') as HTMLElement;
-
-      if (!content || !button || !label) return;
-
-      // Determine labels based on lang
-      const isFrench = document.documentElement.lang === 'fr';
-      const showText = isFrench ? 'Voir plus' : 'Show more';
-      const hideText = isFrench ? 'Voir moins' : 'Show less';
-
-      label.textContent = showText;
-      let expanded = false;
-
-      button.addEventListener('click', () => {
-        expanded = !expanded;
-        if (expanded) {
-          content.style.maxHeight = content.scrollHeight + 'px';
-          icon?.classList.add('rotate-180');
-          label.textContent = hideText;
-        } else {
-          content.style.maxHeight = '0';
-          icon?.classList.remove('rotate-180');
-          label.textContent = showText;
-        }
-      });
-    });
-  }
-
-  // Run on initial load and on Astro page transitions
-  initExperienceToggles();
-  document.addEventListener('astro:after-swap', initExperienceToggles);
-</script>
