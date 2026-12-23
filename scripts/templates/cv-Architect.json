@@ -8,6 +8,8 @@
   "summary": "Senior hands-on software architect with deep experience designing and delivering systems across backend, mobile, and web. Combines technical breadth with a product-minded approach — aligning engineering with business outcomes through pragmatic architecture, mentorship, and cross-functional collaboration.",
   "accomplishments": [
     "Transformed an 8-person iOS team into a high-performing unit — crash-free rate to 99.999%, deployments from 1/week to 4/day, build speeds improved 50%",
+    "Introduced iOS snapshot testing at Desjardins (0% to 77% coverage) and cut code analysis warnings from 600 to 10",
+    "Led agentic AI integration at Desjardins (skills, MCPs); used it to convert legacy Java to Kotlin Multiplatform",
     "Led architecture of a visionOS-native app — 1st Connected Worker Solution on the visionOS App Store, securing an Apple Vision Pro Dev Kit",
     "Provided technical mentorship, training curriculum, and code reviews for 20 developers onboarded internationally — productive within 3 months",
     "Architected CAE's pilot training platform end-to-end: Spring backend, Angular frontend, and native iOS client",
@@ -78,6 +80,7 @@
         "iOS SDK",
         "SwiftUI",
         "Android SDK",
+        "Kotlin Multiplatform",
         "Angular"
       ]
     },
@@ -104,9 +107,28 @@
       ]
     },
     {
+      "label": "iOS Testing",
+      "items": [
+        "XCTest",
+        "XCUITest",
+        "Swift Testing",
+        "Snapshot Testing"
+      ]
+    },
+    {
+      "label": "Code Quality",
+      "items": [
+        "SonarQube",
+        "SwiftLint",
+        "SwiftFormat",
+        "clang-format"
+      ]
+    },
+    {
       "label": "Gen AI",
       "items": [
-        "Claude integration (code & test acceleration)"
+        "Claude integration (code & test acceleration)",
+        "Agentic AI (skills, MCPs)"
       ]
     },
     {
@@ -129,11 +151,13 @@
       "company": "Desjardins",
       "title": "Senior iOS Developer",
       "dates": "2026 — Present",
-      "description": "Senior iOS developer at North America's largest cooperative financial group. Contributing to mobile architecture and technical conception using Swift and Kotlin Multiplatform.",
+      "description": "Senior iOS developer at North America's largest cooperative financial group. Developing and architecting mobile solutions using Swift and Kotlin Multiplatform.",
       "bullets": [
-        "Architecture & Conception: Contributing to iOS architecture design, technical analysis, and application conception for financial services",
-        "Cross-Platform Strategy: Leveraging Kotlin Multiplatform (KMP) for shared business logic across mobile platforms",
-        "Technical Documentation: Establishing documentation practices and driving testing strategy"
+        "Architecture & Documentation: Designing and evolving iOS architecture, performing technical analysis and application design, and establishing documentation practices",
+        "Cross-Platform Strategy: Converted legacy Java code, previously transpiled to Objective-C with J2ObjC, to Kotlin Multiplatform (KMP) using agentic AI — shared business logic across mobile platforms",
+        "Agentic AI: Leading the integration of agentic AI in the mobile team (skills, MCPs)",
+        "Code Quality: Leading the use of static analysis and formatting tools (SwiftLint, SwiftFormat, clang-format, SonarQube) — reduced warnings from 600 to 10 within a few weeks",
+        "Testing Strategy: Driving testing strategy; introduced snapshot testing to the iOS project, increasing coverage from 0% to 77%"
       ]
     },
     {

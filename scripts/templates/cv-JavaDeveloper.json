@@ -115,17 +115,6 @@
   ],
   "experience": [
     {
-      "company": "Desjardins",
-      "title": "Senior iOS Developer",
-      "dates": "2026 — Present",
-      "description": "Senior iOS developer at North America's largest cooperative financial group. Developing mobile solutions using Kotlin Multiplatform for shared business logic across platforms.",
-      "bullets": [
-        "Kotlin Multiplatform: Building shared business logic with Kotlin Multiplatform (KMP), bridging iOS and Android platforms",
-        "Technical Analysis: Contributing to application conception, technical analysis, and architecture design",
-        "Quality & Documentation: Driving testing strategy and maintaining technical documentation"
-      ]
-    },
-    {
       "company": "Poka Inc.",
       "title": "Lead Developer",
       "dates": "2021 — 2026",

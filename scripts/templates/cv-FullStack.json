@@ -8,6 +8,8 @@
   "summary": "Senior hands-on software engineer with deep experience delivering production-ready software across the full stack — from Spring Boot backends and Angular frontends to native iOS and Android clients. Strong focus on stability, testing, and pragmatic architecture in both enterprise and product environments.",
   "accomplishments": [
     "Led a production iOS app serving 200,000+ DAU with 99.999% crash-free rate across a 450K-line Swift codebase",
+    "Introduced iOS snapshot testing at Desjardins (0% to 77% coverage) and cut code analysis warnings from 600 to 10",
+    "Led agentic AI integration at Desjardins (skills, MCPs); used it to convert legacy Java to Kotlin Multiplatform",
     "Architected full-stack solutions at Spiria: CAE's pilot training platform (Spring/Angular/iOS) and Acosta's retail analytics platform (Node.js/BackboneJS)",
     "Led end-to-end development of a visionOS-native app — 1st Connected Worker Solution on the visionOS App Store, securing an Apple Vision Pro Dev Kit",
     "Integrated CI/CD pipeline improving build speeds by 50% and increasing deployments from 1/week to 4/day through full App Store automation",
@@ -94,15 +96,32 @@
       "items": [
         "JUnit",
         "Mockito",
-        "XCTest",
-        "Swift Testing",
         "Jest"
+      ]
+    },
+    {
+      "label": "iOS Testing",
+      "items": [
+        "XCTest",
+        "XCUITest",
+        "Swift Testing",
+        "Snapshot Testing"
+      ]
+    },
+    {
+      "label": "Code Quality",
+      "items": [
+        "SonarQube",
+        "SwiftLint",
+        "SwiftFormat",
+        "clang-format"
       ]
     },
     {
       "label": "Gen AI",
       "items": [
-        "Claude integration (code & test acceleration)"
+        "Claude integration (code & test acceleration)",
+        "Agentic AI (skills, MCPs)"
       ]
     },
     {
@@ -131,8 +150,11 @@
       "description": "Senior iOS developer at North America's largest cooperative financial group. Building and evolving mobile solutions using Swift and Kotlin Multiplatform.",
       "bullets": [
         "iOS Development: Building features with Swift and Kotlin Multiplatform (KMP) for cross-platform shared logic",
-        "Architecture & Conception: Contributing to iOS architecture design, technical analysis, and application conception",
-        "Quality & Documentation: Driving testing strategy and maintaining technical documentation"
+        "Legacy Modernization: Converted legacy Java code, previously transpiled to Objective-C with J2ObjC, to Kotlin Multiplatform using agentic AI",
+        "Code Quality: Leading the use of static analysis and formatting tools (SwiftLint, SwiftFormat, clang-format, SonarQube) — reduced warnings from 600 to 10 within a few weeks",
+        "Testing Strategy: Driving testing strategy; introduced snapshot testing to the iOS project, increasing coverage from 0% to 77%",
+        "Agentic AI: Leading the integration of agentic AI in the mobile team (skills, MCPs)",
+        "Architecture & Documentation: Designing and evolving iOS architecture, performing technical analysis and application design, and establishing documentation practices"
       ]
     },
     {

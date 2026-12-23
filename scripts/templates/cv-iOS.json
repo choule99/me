@@ -8,6 +8,8 @@
   "summary": "Senior hands-on iOS engineer with deep experience building reliable, scalable mobile products on Apple platforms. Passionate about code quality, CI/CD automation, and emerging technologies like visionOS, with a strong focus on stability, testing, and pragmatic architecture.",
   "accomplishments": [
     "Stabilized a 450,000-line Swift codebase (200,000 DAU): Achieved 99.999% crash-free session rate and accelerated release cadence from 1/week to 4/day.",
+    "Introduced iOS snapshot testing at Desjardins (0% to 77% coverage) and cut code analysis warnings from 600 to 10.",
+    "Led agentic AI integration at Desjardins (skills, MCPs); used it to convert legacy Java to Kotlin Multiplatform.",
     "Built and shipped a visionOS-native app selected by Apple for a Vision Pro Dev Kit; launched as the 1st Connected Worker Solution on the visionOS App Store.",
     "Automated App Store deployments end-to-end: Increased release cadence from 1/week to 4/day and accelerated CI build times by 50%.",
     "Provided technical mentorship and code reviews for 20 developers onboarded internationally — team operational within 3 months.",
@@ -88,9 +90,28 @@
       ]
     },
     {
+      "label": "Testing",
+      "items": [
+        "XCTest",
+        "XCUITest",
+        "Swift Testing",
+        "Snapshot Testing"
+      ]
+    },
+    {
+      "label": "Code Quality",
+      "items": [
+        "SonarQube",
+        "SwiftLint",
+        "SwiftFormat",
+        "clang-format"
+      ]
+    },
+    {
       "label": "Gen AI",
       "items": [
-        "Claude integration (code & test acceleration)"
+        "Claude integration (code & test acceleration)",
+        "Agentic AI (skills, MCPs)"
       ]
     },
     {
@@ -127,8 +148,11 @@
       "description": "Senior iOS developer at North America's largest cooperative financial group. Developing and architecting mobile solutions using Swift and Kotlin Multiplatform for millions of members.",
       "bullets": [
         "iOS Development: Building native iOS features with Swift and shared business logic via Kotlin Multiplatform (KMP)",
-        "iOS Architecture: Contributing to architecture design, ensuring scalability and maintainability of the mobile platform",
-        "Quality Engineering: Driving testing strategy, technical analysis, and comprehensive documentation practices"
+        "Code Quality: Leading the use of static analysis and formatting tools (SwiftLint, SwiftFormat, clang-format, SonarQube) — reduced warnings from 600 to 10 within a few weeks",
+        "Testing Strategy: Driving testing strategy; introduced snapshot testing to the iOS project, increasing coverage from 0% to 77%",
+        "Legacy Modernization: Converted legacy Java code, previously transpiled to Objective-C with J2ObjC, to Kotlin Multiplatform using agentic AI",
+        "Agentic AI: Leading the integration of agentic AI in the mobile team (skills, MCPs)",
+        "iOS Architecture: Designing and evolving iOS architecture, performing technical analysis and application design, and establishing documentation practices"
       ]
     },
     {

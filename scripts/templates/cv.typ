@@ -68,9 +68,12 @@
 // ── Accomplishments ──
 #section-heading(s-accomplishments)
 
-#for item in data.accomplishments {
-  bullet-item(item)
-  v(1pt)
+#{
+  set block(spacing: 7pt)
+  for item in data.accomplishments {
+    bullet-item(item)
+    v(1pt)
+  }
 }
 
 // ── Skills ──

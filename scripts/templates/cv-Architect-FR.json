@@ -22,6 +22,8 @@
   "summary": "Architecte logiciel sénior avec une expérience approfondie dans la conception et la livraison de systèmes backend, mobiles et web. Combine une vaste expertise technique avec une approche orientée produit — alignant l'ingénierie avec les objectifs d'affaires à travers une architecture pragmatique, le mentorat et la collaboration interfonctionnelle.",
   "accomplishments": [
     "Transformé une équipe iOS de 8 personnes en une unité hautement performante — taux sans plantage à 99,999 %, déploiements de 1/semaine à 4/jour, vitesse de compilation améliorée de 50 %",
+    "Introduit les tests de snapshot iOS chez Desjardins (couverture de 0 % à 77 %) ; avertissements réduits de 600 à 10",
+    "Dirigé l'intégration de l'IA agentique chez Desjardins ; conversion de code Java hérité vers Kotlin Multiplatform",
     "Dirigé l'architecture d'une application native visionOS — 1re solution pour travailleurs connectés sur l'App Store visionOS, obtention d'un Apple Vision Pro Dev Kit",
     "Mentorat technique, programme de formation sur mesure et revues de code inter-fuseaux pour 20 développeurs intégrés à l'international — productifs en 3 mois",
     "Conçu la plateforme de formation des pilotes de CAE de bout en bout : backend Spring, frontend Angular et client iOS natif",
@@ -92,6 +94,7 @@
         "iOS SDK",
         "SwiftUI",
         "Android SDK",
+        "Kotlin Multiplatform",
         "Angular"
       ]
     },
@@ -118,9 +121,28 @@
       ]
     },
     {
+      "label": "Tests iOS",
+      "items": [
+        "XCTest",
+        "XCUITest",
+        "Swift Testing",
+        "Snapshot Testing"
+      ]
+    },
+    {
+      "label": "Qualité du code",
+      "items": [
+        "SonarQube",
+        "SwiftLint",
+        "SwiftFormat",
+        "clang-format"
+      ]
+    },
+    {
       "label": "IA Générative",
       "items": [
-        "Claude (accélération code & tests)"
+        "Claude (accélération code & tests)",
+        "IA agentique (skills, MCP)"
       ]
     },
     {
@@ -143,11 +165,13 @@
       "company": "Desjardins",
       "title": "Développeur iOS sénior",
       "dates": "2026 — Présent",
-      "description": "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Contribution à l'architecture mobile et à la conception technique avec Swift et Kotlin Multiplatform.",
+      "description": "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Développement et architecture de solutions mobiles avec Swift et Kotlin Multiplatform.",
       "bullets": [
-        "Architecture & Conception : Contribution à la conception architecturale iOS, l'analyse technique et la conception applicative pour les services financiers",
-        "Stratégie multiplateforme : Utilisation de Kotlin Multiplatform (KMP) pour la logique d'affaires partagée entre plateformes mobiles",
-        "Documentation technique : Établissement de pratiques de documentation et pilotage de la stratégie de tests"
+        "Architecture & Documentation : Conception et évolution de l'architecture iOS, analyse technique, conception applicative et établissement de pratiques de documentation",
+        "Stratégie multiplateforme : Conversion de code Java hérité, auparavant transpilé en Objective-C avec J2ObjC, vers Kotlin Multiplatform (KMP) à l'aide de l'IA agentique — logique d'affaires partagée entre plateformes mobiles",
+        "IA agentique : Direction de l'intégration de l'IA agentique au sein de l'équipe mobile (skills, MCP)",
+        "Qualité du code : Direction de l'utilisation des outils d'analyse statique et de formatage (SwiftLint, SwiftFormat, clang-format, SonarQube) — avertissements réduits de 600 à 10 en quelques semaines",
+        "Stratégie de tests : Pilotage de la stratégie de tests ; introduction des tests de snapshot dans le projet iOS, portant la couverture de 0 % à 77 %"
       ]
     },
     {

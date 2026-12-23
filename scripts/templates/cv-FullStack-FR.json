@@ -22,6 +22,8 @@
   "summary": "Ingénieur logiciel sénior avec une expérience approfondie dans la livraison de logiciels de production sur l'ensemble de la pile — des backends Spring Boot et frontends Angular aux clients natifs iOS et Android. Accent marqué sur la stabilité, les tests et une architecture pragmatique en environnements d'entreprise et produit.",
   "accomplishments": [
     "Dirigé une application iOS en production servant plus de 200 000 utilisateurs actifs quotidiens avec un taux sans plantage de 99,999 % sur une base de code Swift de 450K lignes",
+    "Introduit les tests de snapshot iOS chez Desjardins (couverture de 0 % à 77 %) ; avertissements réduits de 600 à 10",
+    "Dirigé l'intégration de l'IA agentique chez Desjardins ; conversion de code Java hérité vers Kotlin Multiplatform",
     "Conçu des solutions full-stack chez Spiria : plateforme de formation des pilotes de CAE (Spring/Angular/iOS) et plateforme d'analytique de détail Acosta (Node.js/BackboneJS)",
     "Dirigé le développement complet d'une application native visionOS — 1re solution pour travailleurs connectés sur l'App Store visionOS, obtention d'un Apple Vision Pro Dev Kit",
     "Intégré un pipeline CI/CD améliorant la vitesse de compilation de 50 % et augmentant les déploiements de 1/semaine à 4/jour grâce à l'automatisation complète de l'App Store",
@@ -108,15 +110,32 @@
       "items": [
         "JUnit",
         "Mockito",
-        "XCTest",
-        "Swift Testing",
         "Jest"
+      ]
+    },
+    {
+      "label": "Tests iOS",
+      "items": [
+        "XCTest",
+        "XCUITest",
+        "Swift Testing",
+        "Snapshot Testing"
+      ]
+    },
+    {
+      "label": "Qualité du code",
+      "items": [
+        "SonarQube",
+        "SwiftLint",
+        "SwiftFormat",
+        "clang-format"
       ]
     },
     {
       "label": "IA Générative",
       "items": [
-        "Claude (accélération code & tests)"
+        "Claude (accélération code & tests)",
+        "IA agentique (skills, MCP)"
       ]
     },
     {
@@ -145,8 +164,11 @@
       "description": "Développeur iOS sénior au sein du plus grand groupe financier coopératif en Amérique du Nord. Construction et évolution de solutions mobiles avec Swift et Kotlin Multiplatform.",
       "bullets": [
         "Développement iOS : Construction de fonctionnalités avec Swift et Kotlin Multiplatform (KMP) pour la logique partagée multiplateforme",
-        "Architecture & Conception : Contribution à la conception architecturale iOS, l'analyse technique et la conception applicative",
-        "Qualité & Documentation : Pilotage de la stratégie de tests et maintenance de la documentation technique"
+        "Modernisation du legacy : Conversion de code Java hérité, auparavant transpilé en Objective-C avec J2ObjC, vers Kotlin Multiplatform à l'aide de l'IA agentique",
+        "Qualité du code : Direction de l'utilisation des outils d'analyse statique et de formatage (SwiftLint, SwiftFormat, clang-format, SonarQube) — avertissements réduits de 600 à 10 en quelques semaines",
+        "Stratégie de tests : Pilotage de la stratégie de tests ; introduction des tests de snapshot dans le projet iOS, portant la couverture de 0 % à 77 %",
+        "IA agentique : Direction de l'intégration de l'IA agentique au sein de l'équipe mobile (skills, MCP)",
+        "Architecture & Documentation : Conception et évolution de l'architecture iOS, analyse technique, conception applicative et établissement de pratiques de documentation"
       ]
     },
     {
